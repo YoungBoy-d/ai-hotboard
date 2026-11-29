@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "weekday": "周六",
+  "date": "2026-11-29",
+  "weekday": "周日",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 5.8M · 👍 21.9k",
+          "score_label": "⬇ 5.6M · 👍 22.0k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 396.0k · 👍 16.4k",
+          "score_label": "⬇ 385.3k · 👍 16.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -63,7 +63,7 @@
           "key": "hf:4",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.1M · 👍 13.8k",
+          "score_label": "⬇ 3.1M · 👍 13.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 595.5k · 👍 12.0k",
+          "score_label": "⬇ 566.4k · 👍 12.0k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -200,7 +200,7 @@
           "key": "github:1",
           "title": "elementalsouls/Claude-BugHunter",
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "score_label": "★ 1,608 stars today · ★ 26,524 总",
+          "score_label": "★ 1,367 stars today · ★ 27,702 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -217,7 +217,7 @@
           "key": "github:2",
           "title": "jingyaogong/minimind",
           "url": "https://github.com/jingyaogong/minimind",
-          "score_label": "★ 660 stars today · ★ 72,354 总",
+          "score_label": "★ 395 stars today · ★ 72,683 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -234,7 +234,7 @@
           "key": "github:3",
           "title": "openvinotoolkit/openvino",
           "url": "https://github.com/openvinotoolkit/openvino",
-          "score_label": "★ 151 stars today · ★ 12,985 总",
+          "score_label": "★ 113 stars today · ★ 13,071 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -251,7 +251,7 @@
           "key": "github:4",
           "title": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "score_label": "★ 725 stars today · ★ 74,613 总",
+          "score_label": "★ 495 stars today · ★ 75,115 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -268,7 +268,7 @@
           "key": "github:5",
           "title": "mvanhorn/last30days-skill",
           "url": "https://github.com/mvanhorn/last30days-skill",
-          "score_label": "★ 675 stars today · ★ 76,516 总",
+          "score_label": "★ 513 stars today · ★ 77,030 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -290,9 +290,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Michael Nielsen took down his book on neural nets",
-          "url": "https://neuralnetworksanddeeplearning.com/",
-          "score_label": "▲ 518 · 💬 318",
+          "title": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "score_label": "▲ 412 · 💬 226",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -302,29 +302,27 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "neuralnetworksanddeeplearning.com"
+          "domain": "emailfa.st"
         },
         {
           "key": "hackernews:2",
-          "title": "GPT 6.2 Astra Solves a Historical Mystery",
-          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-          "score_label": "▲ 435 · 💬 277",
+          "title": "Optimizing Rustc's next trait solver",
+          "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+          "score_label": "▲ 103 · 💬 8",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "generativehistory.substack.com"
+          "domain": "donsz.nl"
         },
         {
           "key": "hackernews:3",
-          "title": "Show HN: DragDropMath – Learn math by feel",
-          "url": "https://dragdropmath.com/",
-          "score_label": "▲ 132 · 💬 38",
+          "title": "Conductive Dyes Could Turn Hair into EEG Electrodes",
+          "url": "https://spectrum.ieee.org/hair-dye-eeg-electroencephalography",
+          "score_label": "▲ 53 · 💬 13",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -332,35 +330,7 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "dragdropmath.com"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "Loom seamlessly combines weaving, knitting and braiding",
-          "url": "https://news.cornell.edu/stories/2026/11/loom-seamlessly-combines-weaving-knitting-and-braiding",
-          "score_label": "▲ 82 · 💬 7",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "news.cornell.edu"
-        },
-        {
-          "key": "hackernews:5",
-          "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-          "url": "https://github.com/skeeto/prospero",
-          "score_label": "▲ 66 · 💬 22",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "github.com"
+          "domain": "spectrum.ieee.org"
         }
       ]
     },
@@ -371,6 +341,54 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+          "url": "https://www.solidot.org/story?sid=86019",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-11-28",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
+          "url": "https://www.solidot.org/story?sid=86018",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-11-28",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
+          "title": "科学家用海鸟监视关闭 AIS 信号的船只",
+          "url": "https://www.solidot.org/story?sid=86016",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-11-28",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:4",
           "title": "Kimi 向科学家提供最高 2 万美元 API 免费额度",
           "url": "https://www.solidot.org/story?sid=86015",
           "score_label": "",
@@ -386,7 +404,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:5",
           "title": "Take-Two 无法阻止用户利用 AI 将 GTA 6 移植到 PC 上",
           "url": "https://www.solidot.org/story?sid=86014",
           "score_label": "",
@@ -400,54 +418,6 @@
           "meta": "📅 2026-11-27",
           "trend": "",
           "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-          "url": "https://sspai.com/post/116773",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-11-26",
-          "trend": "",
-          "domain": "sspai.com"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "图库平台充斥着生成式 AI 图像",
-          "url": "https://www.solidot.org/story?sid=85999",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-11-26",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-          "url": "https://sspai.com/post/119563",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-11-26",
-          "trend": "",
-          "domain": "sspai.com"
         }
       ]
     },
@@ -458,9 +428,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
-          "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 256",
+          "title": "别再裸用 Claude Code 了！32 个亲测Skills + 8 个 MCP，开发效率直接拉满！",
+          "url": "https://juejin.cn/post/7620060655607857178",
+          "score_label": "👍 889",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -472,6 +442,20 @@
         },
         {
           "key": "juejin:2",
+          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
+          "url": "https://juejin.cn/post/7685276242113019938",
+          "score_label": "👍 259",
+          "extra": "",
+          "source": "juejin",
+          "source_label": "掘金 AI",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "juejin.cn"
+        },
+        {
+          "key": "juejin:3",
           "title": "DeepSeek Harness 值得安装的 15 款插件",
           "url": "https://juejin.cn/post/7675273747710001206",
           "score_label": "👍 125",
@@ -485,24 +469,10 @@
           "domain": "juejin.cn"
         },
         {
-          "key": "juejin:3",
-          "title": " 2028编程圈很火的10个Skills",
-          "url": "https://juejin.cn/post/7695999629460029466",
-          "score_label": "👍 93",
-          "extra": "",
-          "source": "juejin",
-          "source_label": "掘金 AI",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "juejin.cn"
-        },
-        {
           "key": "juejin:4",
-          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
-          "url": "https://juejin.cn/post/7686407614478893108",
-          "score_label": "👍 66",
+          "title": "AI写长篇小说为什么30章必崩",
+          "url": "https://juejin.cn/post/7674372498315460658",
+          "score_label": "👍 121",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -514,9 +484,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "用了这 Skill，前端兄弟都觉得好",
-          "url": "https://juejin.cn/post/7708682938188578854",
-          "score_label": "👍 54",
+          "title": " 2028编程圈很火的10个Skills",
+          "url": "https://juejin.cn/post/7695999629460029466",
+          "score_label": "👍 95",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -530,5 +500,5 @@
     }
   ],
   "source_count": 6,
-  "total": 30
+  "total": 28
 }
