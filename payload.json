@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "weekday": "周二",
+  "date": "2026-12-02",
+  "weekday": "周三",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 5.0M · 👍 22.2k",
+          "score_label": "⬇ 4.8M · 👍 20.8k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 374.2k · 👍 16.5k",
+          "score_label": "⬇ 368.2k · 👍 16.1k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -44,26 +44,9 @@
         },
         {
           "key": "hf:3",
-          "title": "deepseek-ai/DeepSeek-R1",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "score_label": "⬇ 1.4M · 👍 14.5k",
-          "extra": "",
-          "source": "hf",
-          "source_label": "HuggingFace 模型",
-          "summary": "",
-          "tags": [
-            "LLM",
-            "开源"
-          ],
-          "meta": "作者 · deepseek-ai  ·  框架 · transformers  ·  许可 · mit",
-          "trend": "",
-          "domain": "huggingface.co"
-        },
-        {
-          "key": "hf:4",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.1M · 👍 14.2k",
+          "score_label": "⬇ 3.1M · 👍 13.8k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -77,10 +60,27 @@
           "domain": "huggingface.co"
         },
         {
+          "key": "hf:4",
+          "title": "deepseek-ai/DeepSeek-R1",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+          "score_label": "⬇ 1.7M · 👍 13.7k",
+          "extra": "",
+          "source": "hf",
+          "source_label": "HuggingFace 模型",
+          "summary": "",
+          "tags": [
+            "LLM",
+            "开源"
+          ],
+          "meta": "作者 · deepseek-ai  ·  框架 · transformers  ·  许可 · mit",
+          "trend": "",
+          "domain": "huggingface.co"
+        },
+        {
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 518.4k · 👍 12.0k",
+          "score_label": "⬇ 498.3k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -102,8 +102,8 @@
       "items": [
         {
           "key": "arxiv:1",
-          "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
-          "url": "http://arxiv.org/abs/2611.41910v1",
+          "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+          "url": "http://arxiv.org/abs/2612.02456v1",
           "score_label": "",
           "extra": "cs.AI",
           "source": "arxiv",
@@ -113,14 +113,31 @@
             "论文",
             "AI"
           ],
-          "meta": "作者 · Chenchen Jing, Hongli Guo, Huarong Jia  ·  📅 2026-11-30  ·  📄 PDF",
+          "meta": "作者 · John Lau, Ziheng Tan, Chenyu Lu  ·  📅 2026-12-01  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
           "key": "arxiv:2",
-          "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
-          "url": "http://arxiv.org/abs/2611.41908v1",
+          "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+          "url": "http://arxiv.org/abs/2612.02448v1",
+          "score_label": "",
+          "extra": "cs.LG",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "ML"
+          ],
+          "meta": "作者 · Ruixiang Zhang  ·  📅 2026-12-01  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:3",
+          "title": "WASD: Writing Agents Steer Dreams",
+          "url": "http://arxiv.org/abs/2612.02446v1",
           "score_label": "",
           "extra": "cs.RO",
           "source": "arxiv",
@@ -131,32 +148,32 @@
             "机器人",
             "AI"
           ],
-          "meta": "作者 · Xueyi Liu, Haozhe Cui, Xizhe Feng  ·  📅 2026-11-30  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:3",
-          "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
-          "url": "http://arxiv.org/abs/2611.41906v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML",
-            "AI"
-          ],
-          "meta": "作者 · Hongyi Tao, Dingzhi Yu, Difan Zou  ·  📅 2026-11-30  ·  📄 PDF",
+          "meta": "作者 · Xi Lin, Zhixu Li, Wenqian Zhang  ·  📅 2026-12-01  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
           "key": "arxiv:4",
-          "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-          "url": "http://arxiv.org/abs/2611.41901v1",
+          "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
+          "url": "http://arxiv.org/abs/2612.02447v1",
+          "score_label": "",
+          "extra": "cs.CV",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "CV",
+            "AI"
+          ],
+          "meta": "作者 · Minkyeong Jeon, Seokju Cho, Eunju Yang  ·  📅 2026-12-01  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:5",
+          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+          "url": "http://arxiv.org/abs/2612.02442v1",
           "score_label": "",
           "extra": "cs.AI",
           "source": "arxiv",
@@ -164,26 +181,10 @@
           "summary": "",
           "tags": [
             "论文",
-            "AI"
+            "AI",
+            "NLP"
           ],
-          "meta": "作者 · Zisu Huang, Zicong Zhang, Jingwen Xu  ·  📅 2026-11-30  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:5",
-          "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
-          "url": "http://arxiv.org/abs/2611.41894v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML"
-          ],
-          "meta": "作者 · Iris Liao, Maximilian Krahn, Emre Ulusoy  ·  📅 2026-11-30  ·  📄 PDF",
+          "meta": "作者 · Zezi Zeng, Yuke Zhao, Muzhao Tian  ·  📅 2026-12-01  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         }
@@ -198,7 +199,7 @@
           "key": "github:1",
           "title": "elementalsouls/Claude-BugHunter",
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "score_label": "★ 1,590 stars today · ★ 31,311 总",
+          "score_label": "★ 1,593 stars today · ★ 33,085 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -215,7 +216,7 @@
           "key": "github:2",
           "title": "jingyaogong/minimind",
           "url": "https://github.com/jingyaogong/minimind",
-          "score_label": "★ 696 stars today · ★ 74,195 总",
+          "score_label": "★ 557 stars today · ★ 74,785 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -232,7 +233,7 @@
           "key": "github:3",
           "title": "openvinotoolkit/openvino",
           "url": "https://github.com/openvinotoolkit/openvino",
-          "score_label": "★ 165 stars today · ★ 13,427 总",
+          "score_label": "★ 157 stars today · ★ 13,602 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -249,7 +250,7 @@
           "key": "github:4",
           "title": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "score_label": "★ 893 stars today · ★ 76,991 总",
+          "score_label": "★ 807 stars today · ★ 77,849 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -266,7 +267,7 @@
           "key": "github:5",
           "title": "mvanhorn/last30days-skill",
           "url": "https://github.com/mvanhorn/last30days-skill",
-          "score_label": "★ 754 stars today · ★ 78,764 总",
+          "score_label": "★ 691 stars today · ★ 79,536 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -288,9 +289,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-          "url": "https://cirg.org/statements/1/",
-          "score_label": "▲ 768 · 💬 413",
+          "title": "Anthropic and OpenAI should release their secret internal models",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "score_label": "▲ 337 · 💬 174",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -300,45 +301,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "cirg.org"
+          "domain": "dwarkesh.com"
         },
         {
           "key": "hackernews:2",
-          "title": "CrowdGPT – A Collaboratively Trained AI",
-          "url": "https://www.crowdgpt.net/",
-          "score_label": "▲ 569 · 💬 221",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "crowdgpt.net"
-        },
-        {
-          "key": "hackernews:3",
-          "title": "Hetzner Inference API",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "score_label": "▲ 458 · 💬 152",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "hetzner.com"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-          "url": "https://blog.cloudflare.com/open-clairic/",
-          "score_label": "▲ 258 · 💬 54",
+          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "score_label": "▲ 204 · 💬 28",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -346,13 +315,13 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "blog.cloudflare.com"
+          "domain": "lists.zx2c4.com"
         },
         {
-          "key": "hackernews:5",
-          "title": "Squashfs: Fix a lot of AI issues and AI style issues",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-          "score_label": "▲ 198 · 💬 160",
+          "key": "hackernews:3",
+          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+          "score_label": "▲ 183 · 💬 179",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -362,7 +331,37 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "lkml.iu.edu"
+          "domain": "gamemaker.io"
+        },
+        {
+          "key": "hackernews:4",
+          "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+          "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+          "score_label": "▲ 108 · 💬 122",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "cbc.ca"
+        },
+        {
+          "key": "hackernews:5",
+          "title": "AI adoption is an org design problem",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "score_label": "▲ 90 · 💬 50",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "cottageindustry.ai"
         }
       ]
     },
@@ -373,8 +372,8 @@
       "items": [
         {
           "key": "ai_zh:1",
-          "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
-          "url": "https://www.solidot.org/story?sid=86043",
+          "title": "教师在帮助学生解难题上优于 AI",
+          "url": "https://www.solidot.org/story?sid=86056",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -383,14 +382,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-01",
+          "meta": "📅 2026-12-02",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:2",
-          "title": "牛津的 2026 年年度单词是 slopaganda",
-          "url": "https://www.solidot.org/story?sid=86041",
+          "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+          "url": "https://www.solidot.org/story?sid=86055",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -399,14 +398,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-01",
+          "meta": "📅 2026-12-02",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:3",
-          "title": "Anthropic 模型在基于格的后量子算法中发现弱点",
-          "url": "https://www.solidot.org/story?sid=86040",
+          "title": "亚马逊发布其首个开放权重模型 Ergo",
+          "url": "https://www.solidot.org/story?sid=86048",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -415,14 +414,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-01",
+          "meta": "📅 2026-12-02",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:4",
-          "title": "亚马逊透露 AI 驱动的字处理和电子表格应用挑战微软",
-          "url": "https://www.solidot.org/story?sid=86038",
+          "title": "Michael Caine 爵士去世，享年 93 岁",
+          "url": "https://www.solidot.org/story?sid=86046",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -431,14 +430,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-01",
+          "meta": "📅 2026-12-02",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:5",
-          "title": "由于 AI slop 大量涌入 Valve 取消明年 2 月的 Steam 新品节",
-          "url": "https://www.solidot.org/story?sid=86037",
+          "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
+          "url": "https://www.solidot.org/story?sid=86043",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -460,9 +459,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "别再裸用 Claude Code 了！32 个亲测Skills + 8 个 MCP，开发效率直接拉满！",
-          "url": "https://juejin.cn/post/7620060655607857178",
-          "score_label": "👍 889",
+          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
+          "url": "https://juejin.cn/post/7637856870833635343",
+          "score_label": "👍 571",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -476,7 +475,7 @@
           "key": "juejin:2",
           "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
           "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 265",
+          "score_label": "👍 266",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -488,9 +487,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "AI全栈开发最佳实践💐",
-          "url": "https://juejin.cn/post/7680741276414296104",
-          "score_label": "👍 135",
+          "title": "漫话大模型：7 家中国公司被点名「蒸馏」，他们到底偷走了什么？",
+          "url": "https://juejin.cn/post/7690769804492341298",
+          "score_label": "👍 82",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -502,9 +501,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "DeepSeek Harness 值得安装的 15 款插件",
-          "url": "https://juejin.cn/post/7675273747710001206",
-          "score_label": "👍 126",
+          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
+          "url": "https://juejin.cn/post/7686407614478893108",
+          "score_label": "👍 67",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -516,9 +515,9 @@
         },
         {
           "key": "juejin:5",
-          "title": " 2028编程圈很火的10个Skills",
-          "url": "https://juejin.cn/post/7695999629460029466",
-          "score_label": "👍 102",
+          "title": "Three.js 医院三维大屏实战：Codex + Blender MCP + React 从建模到交互全流程",
+          "url": "https://juejin.cn/post/7700887980140429322",
+          "score_label": "👍 55",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
