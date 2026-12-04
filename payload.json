@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "weekday": "周三",
+  "date": "2026-12-04",
+  "weekday": "周五",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 4.8M · 👍 20.8k",
+          "score_label": "⬇ 4.6M · 👍 20.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 368.2k · 👍 16.1k",
+          "score_label": "⬇ 360.9k · 👍 16.1k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.1M · 👍 13.8k",
+          "score_label": "⬇ 3.0M · 👍 13.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -63,7 +63,7 @@
           "key": "hf:4",
           "title": "deepseek-ai/DeepSeek-R1",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "score_label": "⬇ 1.7M · 👍 13.7k",
+          "score_label": "⬇ 1.9M · 👍 13.7k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 498.3k · 👍 11.9k",
+          "score_label": "⬇ 502.9k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -102,42 +102,8 @@
       "items": [
         {
           "key": "arxiv:1",
-          "title": "Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
-          "url": "http://arxiv.org/abs/2612.02456v1",
-          "score_label": "",
-          "extra": "cs.AI",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "AI"
-          ],
-          "meta": "作者 · John Lau, Ziheng Tan, Chenyu Lu  ·  📅 2026-12-01  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:2",
-          "title": "Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
-          "url": "http://arxiv.org/abs/2612.02448v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML"
-          ],
-          "meta": "作者 · Ruixiang Zhang  ·  📅 2026-12-01  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:3",
-          "title": "WASD: Writing Agents Steer Dreams",
-          "url": "http://arxiv.org/abs/2612.02446v1",
+          "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+          "url": "http://arxiv.org/abs/2612.04361v1",
           "score_label": "",
           "extra": "cs.RO",
           "source": "arxiv",
@@ -146,34 +112,16 @@
           "tags": [
             "论文",
             "机器人",
-            "AI"
+            "CV"
           ],
-          "meta": "作者 · Xi Lin, Zhixu Li, Wenqian Zhang  ·  📅 2026-12-01  ·  📄 PDF",
+          "meta": "作者 · Qixin Xiao, Zhengjie Xu, Ye Li  ·  📅 2026-12-02  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
-          "key": "arxiv:4",
-          "title": "SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents",
-          "url": "http://arxiv.org/abs/2612.02447v1",
-          "score_label": "",
-          "extra": "cs.CV",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "CV",
-            "AI"
-          ],
-          "meta": "作者 · Minkyeong Jeon, Seokju Cho, Eunju Yang  ·  📅 2026-12-01  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:5",
-          "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-          "url": "http://arxiv.org/abs/2612.02442v1",
+          "key": "arxiv:2",
+          "title": "Grounded Policy Learning for Computer Use Agents",
+          "url": "http://arxiv.org/abs/2612.04357v1",
           "score_label": "",
           "extra": "cs.AI",
           "source": "arxiv",
@@ -184,7 +132,61 @@
             "AI",
             "NLP"
           ],
-          "meta": "作者 · Zezi Zeng, Yuke Zhao, Muzhao Tian  ·  📅 2026-12-01  ·  📄 PDF",
+          "meta": "作者 · Hyunseo Yang, Byungwoo Jeon, Jinheon Baek  ·  📅 2026-12-02  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:3",
+          "title": "FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks",
+          "url": "http://arxiv.org/abs/2612.04353v1",
+          "score_label": "",
+          "extra": "cs.LG",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "ML",
+            "AI"
+          ],
+          "meta": "作者 · Hongbo Chen, Zihao Ren  ·  📅 2026-12-02  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:4",
+          "title": "Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts",
+          "url": "http://arxiv.org/abs/2612.04348v1",
+          "score_label": "",
+          "extra": "cs.LG",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "ML",
+            "AI"
+          ],
+          "meta": "作者 · Adolfo Gonzalez, Victor Parada  ·  📅 2026-12-02  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:5",
+          "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+          "url": "http://arxiv.org/abs/2612.04338v1",
+          "score_label": "",
+          "extra": "cs.CV",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "CV",
+            "AI"
+          ],
+          "meta": "作者 · Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani  ·  📅 2026-12-02  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         }
@@ -199,7 +201,7 @@
           "key": "github:1",
           "title": "elementalsouls/Claude-BugHunter",
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
-          "score_label": "★ 1,593 stars today · ★ 33,085 总",
+          "score_label": "★ 1,422 stars today · ★ 34,520 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -216,7 +218,7 @@
           "key": "github:2",
           "title": "jingyaogong/minimind",
           "url": "https://github.com/jingyaogong/minimind",
-          "score_label": "★ 557 stars today · ★ 74,785 总",
+          "score_label": "★ 513 stars today · ★ 75,316 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -233,7 +235,7 @@
           "key": "github:3",
           "title": "openvinotoolkit/openvino",
           "url": "https://github.com/openvinotoolkit/openvino",
-          "score_label": "★ 157 stars today · ★ 13,602 总",
+          "score_label": "★ 126 stars today · ★ 13,753 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -250,7 +252,7 @@
           "key": "github:4",
           "title": "cathrynlavery/diagram-design",
           "url": "https://github.com/cathrynlavery/diagram-design",
-          "score_label": "★ 807 stars today · ★ 77,849 总",
+          "score_label": "★ 759 stars today · ★ 78,620 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -267,7 +269,7 @@
           "key": "github:5",
           "title": "mvanhorn/last30days-skill",
           "url": "https://github.com/mvanhorn/last30days-skill",
-          "score_label": "★ 691 stars today · ★ 79,536 总",
+          "score_label": "★ 689 stars today · ★ 80,267 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -289,9 +291,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Anthropic and OpenAI should release their secret internal models",
-          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-          "score_label": "▲ 337 · 💬 174",
+          "title": "Rex is now available to everyone",
+          "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+          "score_label": "▲ 650 · 💬 235",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -301,59 +303,29 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "dwarkesh.com"
+          "domain": "superlogical.com"
         },
         {
           "key": "hackernews:2",
-          "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "score_label": "▲ 204 · 💬 28",
+          "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "score_label": "▲ 411 · 💬 145",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [],
+          "tags": [
+            "热议"
+          ],
           "meta": "",
           "trend": "",
-          "domain": "lists.zx2c4.com"
+          "domain": "github.com"
         },
         {
           "key": "hackernews:3",
-          "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-          "score_label": "▲ 183 · 💬 179",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "gamemaker.io"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-          "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
-          "score_label": "▲ 108 · 💬 122",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "cbc.ca"
-        },
-        {
-          "key": "hackernews:5",
-          "title": "AI adoption is an org design problem",
-          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-          "score_label": "▲ 90 · 💬 50",
+          "title": "Post-quantum key exchange in Tailscale v1.106",
+          "url": "https://tailscale.com/blog/pqc-key-exchange",
+          "score_label": "▲ 313 · 💬 49",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -361,7 +333,37 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "cottageindustry.ai"
+          "domain": "tailscale.com"
+        },
+        {
+          "key": "hackernews:4",
+          "title": "Transferring Human Thoughts into Qwen",
+          "url": "https://ruxytrace.com/research/thought-transfer/",
+          "score_label": "▲ 212 · 💬 113",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "ruxytrace.com"
+        },
+        {
+          "key": "hackernews:5",
+          "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+          "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+          "score_label": "▲ 197 · 💬 44",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "axel-labs.com"
         }
       ]
     },
@@ -372,6 +374,70 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
+          "url": "https://sspai.com/post/119998",
+          "score_label": "",
+          "extra": "少数派",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "少数派"
+          ],
+          "meta": "📅 2026-12-04",
+          "trend": "",
+          "domain": "sspai.com"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+          "url": "https://www.solidot.org/story?sid=86066",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-03",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
+          "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+          "url": "https://www.solidot.org/story?sid=86063",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-03",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:4",
+          "title": "派早报：PICO 发布旗舰 MR 头显 Space Pro、富士推出 X-T6 相机等",
+          "url": "https://sspai.com/post/119930",
+          "score_label": "",
+          "extra": "少数派",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "少数派"
+          ],
+          "meta": "📅 2026-12-02",
+          "trend": "",
+          "domain": "sspai.com"
+        },
+        {
+          "key": "ai_zh:5",
           "title": "教师在帮助学生解难题上优于 AI",
           "url": "https://www.solidot.org/story?sid=86056",
           "score_label": "",
@@ -385,70 +451,6 @@
           "meta": "📅 2026-12-02",
           "trend": "",
           "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:2",
-          "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
-          "url": "https://www.solidot.org/story?sid=86055",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-02",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "亚马逊发布其首个开放权重模型 Ergo",
-          "url": "https://www.solidot.org/story?sid=86048",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-02",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "Michael Caine 爵士去世，享年 93 岁",
-          "url": "https://www.solidot.org/story?sid=86046",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-02",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "Google 宣布扩大短信验证以解锁被封禁的账号",
-          "url": "https://www.solidot.org/story?sid=86043",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-01",
-          "trend": "",
-          "domain": "solidot.org"
         }
       ]
     },
@@ -459,9 +461,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
-          "url": "https://juejin.cn/post/7637856870833635343",
-          "score_label": "👍 571",
+          "title": "阿里一面，我霸气反问：你说你们在做Agent项目，说说langchain、muti-agent、a2a这些你们都是怎么做的？面试官一直在擦汗。。",
+          "url": "https://juejin.cn/post/7657453685375369267",
+          "score_label": "👍 585",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -475,7 +477,7 @@
           "key": "juejin:2",
           "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
           "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 266",
+          "score_label": "👍 270",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -487,20 +489,6 @@
         },
         {
           "key": "juejin:3",
-          "title": "漫话大模型：7 家中国公司被点名「蒸馏」，他们到底偷走了什么？",
-          "url": "https://juejin.cn/post/7690769804492341298",
-          "score_label": "👍 82",
-          "extra": "",
-          "source": "juejin",
-          "source_label": "掘金 AI",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "juejin.cn"
-        },
-        {
-          "key": "juejin:4",
           "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
           "url": "https://juejin.cn/post/7686407614478893108",
           "score_label": "👍 67",
@@ -514,10 +502,24 @@
           "domain": "juejin.cn"
         },
         {
+          "key": "juejin:4",
+          "title": "用了这 Skill，前端兄弟都觉得好",
+          "url": "https://juejin.cn/post/7708682938188578854",
+          "score_label": "👍 62",
+          "extra": "",
+          "source": "juejin",
+          "source_label": "掘金 AI",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "juejin.cn"
+        },
+        {
           "key": "juejin:5",
-          "title": "Three.js 医院三维大屏实战：Codex + Blender MCP + React 从建模到交互全流程",
-          "url": "https://juejin.cn/post/7700887980140429322",
-          "score_label": "👍 55",
+          "title": "2026，程序员的时代拐点到了",
+          "url": "https://juejin.cn/post/7694882064269967375",
+          "score_label": "👍 60",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
