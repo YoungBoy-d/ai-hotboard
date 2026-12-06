@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "weekday": "周六",
+  "date": "2026-12-06",
+  "weekday": "周日",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 4.5M · 👍 21.0k",
+          "score_label": "⬇ 4.4M · 👍 21.1k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 343.5k · 👍 16.1k",
+          "score_label": "⬇ 330.2k · 👍 16.1k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.2M · 👍 14.2k",
+          "score_label": "⬇ 3.1M · 👍 14.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -63,7 +63,7 @@
           "key": "hf:4",
           "title": "deepseek-ai/DeepSeek-R1",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "score_label": "⬇ 1.9M · 👍 13.7k",
+          "score_label": "⬇ 2.0M · 👍 13.7k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 485.1k · 👍 11.9k",
+          "score_label": "⬇ 473.6k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -198,9 +198,60 @@
       "items": [
         {
           "key": "github:1",
+          "title": "Infisical/infisical",
+          "url": "https://github.com/Infisical/infisical",
+          "score_label": "★ 499 stars today · ★ 32,183 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "TypeScript"
+          ],
+          "meta": "语言 · TypeScript",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:2",
+          "title": "jundot/omlx",
+          "url": "https://github.com/jundot/omlx",
+          "score_label": "★ 81 stars today · ★ 24,574 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Python"
+          ],
+          "meta": "语言 · Python",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:3",
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "score_label": "★ 181 stars today · ★ 81,370 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Python"
+          ],
+          "meta": "语言 · Python",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:4",
           "title": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
-          "score_label": "★ 694 stars today · ★ 339,893 总",
+          "score_label": "★ 1,125 stars today · ★ 340,781 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -214,10 +265,10 @@
           "domain": "github.com"
         },
         {
-          "key": "github:2",
+          "key": "github:5",
           "title": "bitcoin/bitcoin",
           "url": "https://github.com/bitcoin/bitcoin",
-          "score_label": "★ 49 stars today · ★ 91,144 总",
+          "score_label": "★ 307 stars today · ★ 91,386 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -227,57 +278,6 @@
             "C++"
           ],
           "meta": "语言 · C++",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:3",
-          "title": "ravindu644/Droidspaces-OSS",
-          "url": "https://github.com/ravindu644/Droidspaces-OSS",
-          "score_label": "★ 135 stars today · ★ 3,228 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "Kotlin"
-          ],
-          "meta": "语言 · Kotlin",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:4",
-          "title": "Infisical/infisical",
-          "url": "https://github.com/Infisical/infisical",
-          "score_label": "★ 66 stars today · ★ 31,543 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "TypeScript"
-          ],
-          "meta": "语言 · TypeScript",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:5",
-          "title": "ChromeDevTools/chrome-devtools-mcp",
-          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "score_label": "★ 158 stars today · ★ 60,739 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "TypeScript"
-          ],
-          "meta": "语言 · TypeScript",
           "trend": "",
           "domain": "github.com"
         }
@@ -290,9 +290,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-          "url": "https://an.dywa.ng/ecc.html",
-          "score_label": "▲ 881 · 💬 608",
+          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "score_label": "▲ 1088 · 💬 731",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -302,13 +302,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "an.dywa.ng"
+          "domain": "anthropic.com"
         },
         {
           "key": "hackernews:2",
-          "title": "Intellectual Debt After Generative AI",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-          "score_label": "▲ 573 · 💬 389",
+          "title": "Mistral Vibe: The coding agent for chonky codebases",
+          "url": "https://mistral.ai/products/vibe/",
+          "score_label": "▲ 404 · 💬 140",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -318,55 +318,49 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "noemamag.com"
+          "domain": "mistral.ai"
         },
         {
           "key": "hackernews:3",
-          "title": "My OpenAI Dot made a discovery without me asking",
-          "url": "https://echo.ls/dots-cwc/",
-          "score_label": "▲ 554 · 💬 239",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "score_label": "▲ 194 · 💬 53",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "echo.ls"
+          "domain": "microsoft.ai"
         },
         {
           "key": "hackernews:4",
-          "title": "Claude still falls for old jailbreak exploits",
-          "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-          "score_label": "▲ 355 · 💬 210",
+          "title": "I gave Claude a $100 drone and some instructions",
+          "url": "https://oleksgorpynich.com/blog/claude-drone",
+          "score_label": "▲ 178 · 💬 54",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "spectrum.ieee.org"
+          "domain": "oleksgorpynich.com"
         },
         {
           "key": "hackernews:5",
-          "title": "The spectrum between coding and vibe coding",
-          "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-          "score_label": "▲ 197 · 💬 113",
+          "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "score_label": "▲ 147 · 💬 49",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "dmitryfrank.com"
+          "domain": "esa.int"
         }
       ]
     },
@@ -377,6 +371,22 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "加州居民有权要求与大公司的真人客服对话",
+          "url": "https://www.solidot.org/story?sid=86086",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-05",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
           "title": "全球暖化增加闪电的频率",
           "url": "https://www.solidot.org/story?sid=86081",
           "score_label": "",
@@ -392,7 +402,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:3",
           "title": "英国 AI 大臣建议英国人开设两个银行账号",
           "url": "https://www.solidot.org/story?sid=86080",
           "score_label": "",
@@ -408,7 +418,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:3",
+          "key": "ai_zh:4",
           "title": "亚马逊限制销售 AI 玩具",
           "url": "https://www.solidot.org/story?sid=86077",
           "score_label": "",
@@ -424,7 +434,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:4",
+          "key": "ai_zh:5",
           "title": "比特币币值跌至 5 万美元",
           "url": "https://www.solidot.org/story?sid=86075",
           "score_label": "",
@@ -438,22 +448,6 @@
           "meta": "📅 2026-12-04",
           "trend": "",
           "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-          "url": "https://sspai.com/post/119998",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-04",
-          "trend": "",
-          "domain": "sspai.com"
         }
       ]
     },
@@ -464,9 +458,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "阿里一面，我霸气反问：你说你们在做Agent项目，说说langchain、muti-agent、a2a这些你们都是怎么做的？面试官一直在擦汗。。",
-          "url": "https://juejin.cn/post/7657453685375369267",
-          "score_label": "👍 587",
+          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
+          "url": "https://juejin.cn/post/7711308296166129698",
+          "score_label": "👍 78",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -478,9 +472,9 @@
         },
         {
           "key": "juejin:2",
-          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
-          "url": "https://juejin.cn/post/7637856870833635343",
-          "score_label": "👍 569",
+          "title": "Deepseek Harness 架构解析和应用",
+          "url": "https://juejin.cn/post/7684759404727320627",
+          "score_label": "👍 30",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -492,9 +486,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
-          "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 277",
+          "title": "Jev来了，一个不会说话的AI模型正在改写自动化的规则",
+          "url": "https://juejin.cn/post/7686762541280378889",
+          "score_label": "👍 9",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -506,9 +500,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "Qwen4 被嘲笑了！国模被啥锁死了？",
-          "url": "https://juejin.cn/post/7706826190912880680",
-          "score_label": "👍 83",
+          "title": "Step 5 Preview 实测：和 DeepSeek V4 Pro、GLM5.3 同做一个 3D 游戏",
+          "url": "https://juejin.cn/post/7688265188425973775",
+          "score_label": "👍 6",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -520,9 +514,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
-          "url": "https://juejin.cn/post/7686407614478893108",
-          "score_label": "👍 68",
+          "title": "用 IndexedDB 存用户的文件，我踩过的五个坑",
+          "url": "https://juejin.cn/post/7687208012303728691",
+          "score_label": "👍 4",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
