@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-07",
-  "weekday": "周一",
+  "date": "2026-12-08",
+  "weekday": "周二",
   "editorial": [],
   "sources": [
     {
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 330.2k · 👍 16.2k",
+          "score_label": "⬇ 304.5k · 👍 16.2k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.2M · 👍 14.5k",
+          "score_label": "⬇ 3.1M · 👍 14.7k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 470.7k · 👍 11.9k",
+          "score_label": "⬇ 477.7k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -102,80 +102,8 @@
       "items": [
         {
           "key": "arxiv:1",
-          "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
-          "url": "http://arxiv.org/abs/2612.07984v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML",
-            "CV"
-          ],
-          "meta": "作者 · George Stoica, Yashas Samaga, Ali Farhadi  ·  📅 2026-12-04  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:2",
-          "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
-          "url": "http://arxiv.org/abs/2612.07980v1",
-          "score_label": "",
-          "extra": "cs.RO",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "机器人",
-            "AI"
-          ],
-          "meta": "作者 · Jaden Park, Yiqun Mei, Yong Jae Lee  ·  📅 2026-12-04  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:3",
-          "title": "Manifold-Weighted Neural Networks",
-          "url": "http://arxiv.org/abs/2612.07950v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML",
-            "cs.NE"
-          ],
-          "meta": "作者 · Junyu Ren, Lek-Heng Lim  ·  📅 2026-12-04  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:4",
-          "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
-          "url": "http://arxiv.org/abs/2612.07943v1",
-          "score_label": "",
-          "extra": "cs.CR",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "cs.CR",
-            "AI"
-          ],
-          "meta": "作者 · Raphaël Couronné, Nicolas Berkouk, Benoît Marion  ·  📅 2026-12-04  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:5",
-          "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-          "url": "http://arxiv.org/abs/2612.07941v1",
+          "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
+          "url": "http://arxiv.org/abs/2612.11716v1",
           "score_label": "",
           "extra": "cs.CV",
           "source": "arxiv",
@@ -186,7 +114,77 @@
             "CV",
             "AI"
           ],
-          "meta": "作者 · Dongwon Kim, Yeho Gwon, Gawon Seo  ·  📅 2026-12-04  ·  📄 PDF",
+          "meta": "作者 · Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik  ·  📅 2026-12-07  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:2",
+          "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
+          "url": "http://arxiv.org/abs/2612.11717v1",
+          "score_label": "",
+          "extra": "cs.CV",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "CV",
+            "AI"
+          ],
+          "meta": "作者 · Yujie Guo, Lingteng Qiu, Yihui Yang  ·  📅 2026-12-07  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:3",
+          "title": "Action Decision Models for Computer Use",
+          "url": "http://arxiv.org/abs/2612.11711v1",
+          "score_label": "",
+          "extra": "cs.AI",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "AI"
+          ],
+          "meta": "作者 · Zixian Ma, Piotr Teterwak, David An  ·  📅 2026-12-07  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:4",
+          "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+          "url": "http://arxiv.org/abs/2612.11710v1",
+          "score_label": "",
+          "extra": "cs.CV",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "CV",
+            "AI"
+          ],
+          "meta": "作者 · Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj  ·  📅 2026-12-07  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:5",
+          "title": "Data-Aware Inductive Miner (Extended Version)",
+          "url": "http://arxiv.org/abs/2612.11704v1",
+          "score_label": "",
+          "extra": "cs.AI",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "AI"
+          ],
+          "meta": "作者 · Margarida Ferreira, Inês Lynce, Ruben Martins  ·  📅 2026-12-07  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         }
@@ -199,43 +197,43 @@
       "items": [
         {
           "key": "github:1",
-          "title": "Niko1221/Strata",
-          "url": "https://github.com/Niko1221/Strata",
-          "score_label": "★ 1,170 stars today · ★ 55,205 总",
+          "title": "ChromeDevTools/chrome-devtools-mcp",
+          "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+          "score_label": "★ 400 stars today · ★ 61,985 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "C++"
+            "TypeScript"
           ],
-          "meta": "语言 · C++",
+          "meta": "语言 · TypeScript",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:2",
-          "title": "bitcoin/bitcoin",
-          "url": "https://github.com/bitcoin/bitcoin",
-          "score_label": "★ 276 stars today · ★ 91,932 总",
+          "title": "ruvnet/ruflo",
+          "url": "https://github.com/ruvnet/ruflo",
+          "score_label": "★ 135 stars today · ★ 83,182 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "C++"
+            "TypeScript"
           ],
-          "meta": "语言 · C++",
+          "meta": "语言 · TypeScript",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:3",
-          "title": "jundot/omlx",
-          "url": "https://github.com/jundot/omlx",
-          "score_label": "★ 306 stars today · ★ 24,878 总",
+          "title": "rohitg00/ai-engineering-from-scratch",
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "score_label": "★ 219 stars today · ★ 82,139 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -250,35 +248,35 @@
         },
         {
           "key": "github:4",
-          "title": "jesdga95/basalt",
-          "url": "https://github.com/jesdga95/basalt",
-          "score_label": "★ 304 stars today · ★ 3,700 总",
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude",
+          "score_label": "★ 1,416 stars today · ★ 12,389 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "C++"
+            "Rust"
           ],
-          "meta": "语言 · C++",
+          "meta": "语言 · Rust",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:5",
-          "title": "Infisical/infisical",
-          "url": "https://github.com/Infisical/infisical",
-          "score_label": "★ 702 stars today · ★ 32,795 总",
+          "title": "unslothai/unsloth",
+          "url": "https://github.com/unslothai/unsloth",
+          "score_label": "★ 464 stars today · ★ 82,353 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "TypeScript"
+            "Python"
           ],
-          "meta": "语言 · TypeScript",
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         }
@@ -291,9 +289,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "LLM UI smells and how to avoid them",
-          "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-          "score_label": "▲ 954 · 💬 314",
+          "title": "Critical Vulnerability Chain in TeamViewer Clients",
+          "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+          "score_label": "▲ 557 · 💬 151",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -303,13 +301,29 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "gist.github.com"
+          "domain": "teamviewer.com"
         },
         {
           "key": "hackernews:2",
-          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
-          "url": "https://twitter.com/game00dev/status/2129709935953076495",
-          "score_label": "▲ 414 · 💬 111",
+          "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "score_label": "▲ 384 · 💬 349",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "news.ycombinator.com"
+        },
+        {
+          "key": "hackernews:3",
+          "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+          "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+          "score_label": "▲ 367 · 💬 292",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -322,36 +336,32 @@
           "domain": "twitter.com"
         },
         {
-          "key": "hackernews:3",
-          "title": "NSA weighing restrictions on AI-powered cryptography work",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "score_label": "▲ 323 · 💬 313",
+          "key": "hackernews:4",
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "url": "https://zhoujingyu.com/nedo/",
+          "score_label": "▲ 131 · 💬 16",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "reuters.com"
+          "domain": "zhoujingyu.com"
         },
         {
-          "key": "hackernews:4",
-          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-          "score_label": "▲ 148 · 💬 105",
+          "key": "hackernews:5",
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "url": "https://carol-lyh.github.io/Jeveration/",
+          "score_label": "▲ 64 · 💬 10",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "lesswrong.com"
+          "domain": "carol-lyh.github.io"
         }
       ]
     },
@@ -362,8 +372,40 @@
       "items": [
         {
           "key": "ai_zh:1",
-          "title": "腾讯用开放权重模型解决 65 道数学开放问题",
-          "url": "https://www.solidot.org/story?sid=86095",
+          "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+          "url": "https://www.solidot.org/story?sid=86112",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-08",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+          "url": "https://www.solidot.org/story?sid=86106",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-08",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
+          "title": "AI 订阅服务的留存率较低",
+          "url": "https://www.solidot.org/story?sid=86103",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -377,41 +419,9 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
-          "title": "派早报：特斯拉 FSD 在中国落地",
-          "url": "https://sspai.com/post/120108",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-06",
-          "trend": "",
-          "domain": "sspai.com"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "加州居民有权要求与大公司的真人客服对话",
-          "url": "https://www.solidot.org/story?sid=86086",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-05",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
           "key": "ai_zh:4",
-          "title": "全球暖化增加闪电的频率",
-          "url": "https://www.solidot.org/story?sid=86081",
+          "title": "古腾堡项目下线两周后重新上线",
+          "url": "https://www.solidot.org/story?sid=86101",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -420,14 +430,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-04",
+          "meta": "📅 2026-12-07",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:5",
-          "title": "英国 AI 大臣建议英国人开设两个银行账号",
-          "url": "https://www.solidot.org/story?sid=86080",
+          "title": "腾讯用开放权重模型解决 65 道数学开放问题",
+          "url": "https://www.solidot.org/story?sid=86095",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -436,7 +446,7 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-04",
+          "meta": "📅 2026-12-07",
           "trend": "",
           "domain": "solidot.org"
         }
@@ -449,9 +459,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
-          "url": "https://juejin.cn/post/7637856870833635343",
-          "score_label": "👍 575",
+          "title": "别再裸用 Claude Code 了！32 个亲测Skills + 8 个 MCP，开发效率直接拉满！",
+          "url": "https://juejin.cn/post/7620060655607857178",
+          "score_label": "👍 893",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -465,7 +475,7 @@
           "key": "juejin:2",
           "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
           "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 286",
+          "score_label": "👍 289",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -477,9 +487,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "AI写长篇小说为什么30章必崩",
-          "url": "https://juejin.cn/post/7674372498315460658",
-          "score_label": "👍 122",
+          "title": " 2028编程圈很火的10个Skills",
+          "url": "https://juejin.cn/post/7695999629460029466",
+          "score_label": "👍 117",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -491,9 +501,9 @@
         },
         {
           "key": "juejin:4",
-          "title": " 2028编程圈很火的10个Skills",
-          "url": "https://juejin.cn/post/7695999629460029466",
-          "score_label": "👍 114",
+          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
+          "url": "https://juejin.cn/post/7686407614478893108",
+          "score_label": "👍 69",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -505,9 +515,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
-          "url": "https://juejin.cn/post/7686407614478893108",
-          "score_label": "👍 68",
+          "title": "2026，程序员的时代拐点到了",
+          "url": "https://juejin.cn/post/7694882064269967375",
+          "score_label": "👍 61",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -521,5 +531,5 @@
     }
   ],
   "source_count": 6,
-  "total": 29
+  "total": 30
 }
