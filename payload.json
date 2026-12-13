@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "weekday": "周六",
+  "date": "2026-12-13",
+  "weekday": "周日",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 4.1M · 👍 21.4k",
+          "score_label": "⬇ 4.0M · 👍 21.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 286.2k · 👍 16.2k",
+          "score_label": "⬇ 283.1k · 👍 16.2k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.2M · 👍 15.3k",
+          "score_label": "⬇ 3.2M · 👍 15.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 429.1k · 👍 11.9k",
+          "score_label": "⬇ 368.9k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -200,7 +200,7 @@
           "key": "github:1",
           "title": "mksglu/context-mode",
           "url": "https://github.com/mksglu/context-mode",
-          "score_label": "★ 1,273 stars today · ★ 37,546 总",
+          "score_label": "★ 1,067 stars today · ★ 38,550 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -215,60 +215,60 @@
         },
         {
           "key": "github:2",
-          "title": "zed-industries/gpui",
-          "url": "https://github.com/zed-industries/gpui",
-          "score_label": "★ 648 stars today · ★ 5,779 总",
+          "title": "DietrichGebert/ponytail",
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "score_label": "★ 1,323 stars today · ★ 211,394 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Rust"
+            "JavaScript"
           ],
-          "meta": "语言 · Rust",
+          "meta": "语言 · JavaScript",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:3",
-          "title": "langbot-app/LangBot",
-          "url": "https://github.com/langbot-app/LangBot",
-          "score_label": "★ 926 stars today · ★ 23,674 总",
+          "title": "twobirdsfly/Hentai-Park",
+          "url": "https://github.com/twobirdsfly/Hentai-Park",
+          "score_label": "★ 1,651 stars today · ★ 11,029 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Python"
+            "TypeScript"
           ],
-          "meta": "语言 · Python",
+          "meta": "语言 · TypeScript",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:4",
-          "title": "BaaRai/ARTEX",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "score_label": "★ 1,501 stars today · ★ 38,745 总",
+          "title": "koala73/worldmonitor",
+          "url": "https://github.com/koala73/worldmonitor",
+          "score_label": "★ 606 stars today · ★ 93,885 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Go"
+            "TypeScript"
           ],
-          "meta": "语言 · Go",
+          "meta": "语言 · TypeScript",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:5",
-          "title": "koala73/worldmonitor",
-          "url": "https://github.com/koala73/worldmonitor",
-          "score_label": "★ 608 stars today · ★ 93,309 总",
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "score_label": "★ 78 stars today · ★ 53,169 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -287,84 +287,7 @@
       "key": "hackernews",
       "label": "Hacker News",
       "icon": "🟧",
-      "items": [
-        {
-          "key": "hackernews:1",
-          "title": "GPT-6.3 Astra",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-          "score_label": "▲ 1597 · 💬 880",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "openai.com"
-        },
-        {
-          "key": "hackernews:2",
-          "title": "Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-          "score_label": "▲ 417 · 💬 124",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "danshapiro.com"
-        },
-        {
-          "key": "hackernews:3",
-          "title": "Ask HN: Technical books for learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "score_label": "▲ 284 · 💬 122",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "news.ycombinator.com"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-          "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
-          "score_label": "▲ 42 · 💬 11",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "lakefs.io"
-        },
-        {
-          "key": "hackernews:5",
-          "title": "A brief story about file formats and shipping containers",
-          "url": "https://www.amplifypartners.com/blog-posts/a-brief-story-about-file-formats-and-shipping-containers",
-          "score_label": "▲ 39 · 💬 2",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "amplifypartners.com"
-        }
-      ]
+      "items": []
     },
     {
       "key": "ai_zh",
@@ -373,6 +296,54 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "OpenAI 发布扩展黎曼猜想证明",
+          "url": "https://www.solidot.org/story?sid=86154",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-13",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "德州拟建数据中心项目大部分未找到客户",
+          "url": "https://www.solidot.org/story?sid=86153",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-12",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
+          "title": "捷克政府因网络攻击关闭 IT 系统",
+          "url": "https://www.solidot.org/story?sid=86151",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-12",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:4",
           "title": "2026 全球主流 AI 大模型实测盘点",
           "url": "https://sspai.com/post/120297",
           "score_label": "",
@@ -388,7 +359,7 @@
           "domain": "sspai.com"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:5",
           "title": "Dario Amodei 想要杀死开放权重模型",
           "url": "https://www.solidot.org/story?sid=86148",
           "score_label": "",
@@ -402,54 +373,6 @@
           "meta": "📅 2026-12-11",
           "trend": "",
           "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "泰国反对党领导人成为间谍软件的目标",
-          "url": "https://www.solidot.org/story?sid=86142",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-11",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "时代杂志年度人物是 Dario Amodei",
-          "url": "https://www.solidot.org/story?sid=86141",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-11",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "AI 时代，孩子还需要培养阅读能力吗？",
-          "url": "https://sspai.com/post/118462",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-11",
-          "trend": "",
-          "domain": "sspai.com"
         }
       ]
     },
@@ -460,9 +383,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
-          "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 293",
+          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
+          "url": "https://juejin.cn/post/7637856870833635343",
+          "score_label": "👍 579",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -474,6 +397,20 @@
         },
         {
           "key": "juejin:2",
+          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
+          "url": "https://juejin.cn/post/7685276242113019938",
+          "score_label": "👍 295",
+          "extra": "",
+          "source": "juejin",
+          "source_label": "掘金 AI",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "juejin.cn"
+        },
+        {
+          "key": "juejin:3",
           "title": "AI写长篇小说为什么30章必崩",
           "url": "https://juejin.cn/post/7674372498315460658",
           "score_label": "👍 124",
@@ -487,24 +424,10 @@
           "domain": "juejin.cn"
         },
         {
-          "key": "juejin:3",
+          "key": "juejin:4",
           "title": "2027 年最火的 AI 项目出炉，No.1 易主！",
           "url": "https://juejin.cn/post/7714586518954033192",
-          "score_label": "👍 72",
-          "extra": "",
-          "source": "juejin",
-          "source_label": "掘金 AI",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "juejin.cn"
-        },
-        {
-          "key": "juejin:4",
-          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
-          "url": "https://juejin.cn/post/7686407614478893108",
-          "score_label": "👍 69",
+          "score_label": "👍 74",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -516,9 +439,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "官方点名，DeepSeek Harness 的 4 个神级插件。",
-          "url": "https://juejin.cn/post/7707231949409026058",
-          "score_label": "👍 41",
+          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
+          "url": "https://juejin.cn/post/7686407614478893108",
+          "score_label": "👍 69",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -532,5 +455,5 @@
     }
   ],
   "source_count": 6,
-  "total": 30
+  "total": 25
 }
