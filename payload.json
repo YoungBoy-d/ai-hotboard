@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-18",
-  "weekday": "周五",
+  "date": "2026-12-19",
+  "weekday": "周六",
   "editorial": [],
   "sources": [
     {
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 292.4k · 👍 16.3k",
+          "score_label": "⬇ 291.2k · 👍 16.3k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 357.3k · 👍 11.9k",
+          "score_label": "⬇ 352.5k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -199,26 +199,9 @@
       "items": [
         {
           "key": "github:1",
-          "title": "openai/plugins",
-          "url": "https://github.com/openai/plugins",
-          "score_label": "★ 1,248 stars today · ★ 11,566 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "JavaScript"
-          ],
-          "meta": "语言 · JavaScript",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:2",
           "title": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
-          "score_label": "★ 1,347 stars today · ★ 351,180 总",
+          "score_label": "★ 1,243 stars today · ★ 352,277 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -232,27 +215,44 @@
           "domain": "github.com"
         },
         {
-          "key": "github:3",
-          "title": "shanraisshan/claude-code-best-practice",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "score_label": "★ 1,265 stars today · ★ 72,822 总",
+          "key": "github:2",
+          "title": "openai/plugins",
+          "url": "https://github.com/openai/plugins",
+          "score_label": "★ 1,136 stars today · ★ 12,094 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "HTML"
+            "JavaScript"
           ],
-          "meta": "语言 · HTML",
+          "meta": "语言 · JavaScript",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:3",
+          "title": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "score_label": "★ 718 stars today · ★ 6,679 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Python"
+          ],
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:4",
-          "title": "google-gemini/gemini-skills",
-          "url": "https://github.com/google-gemini/gemini-skills",
-          "score_label": "★ 265 stars today · ★ 6,182 总",
+          "title": "commaai/openpilot",
+          "url": "https://github.com/commaai/openpilot",
+          "score_label": "★ 719 stars today · ★ 65,910 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -267,18 +267,18 @@
         },
         {
           "key": "github:5",
-          "title": "commaai/openpilot",
-          "url": "https://github.com/commaai/openpilot",
-          "score_label": "★ 218 stars today · ★ 65,513 总",
+          "title": "shanraisshan/claude-code-best-practice",
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "score_label": "★ 1,184 stars today · ★ 73,748 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Python"
+            "HTML"
           ],
-          "meta": "语言 · Python",
+          "meta": "语言 · HTML",
           "trend": "",
           "domain": "github.com"
         }
@@ -291,9 +291,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Mistral 5 Nano and Flash",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "score_label": "▲ 1206 · 💬 319",
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "score_label": "▲ 656 · 💬 544",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -303,13 +303,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "mistral.ai"
+          "domain": "blog.google"
         },
         {
           "key": "hackernews:2",
-          "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-          "url": "https://news.ycombinator.com/item?id=50936177",
-          "score_label": "▲ 682 · 💬 268",
+          "title": "Anthropic's Rattle Language",
+          "url": "https://github.com/anthropics/rattle",
+          "score_label": "▲ 626 · 💬 372",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -319,13 +319,43 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "news.ycombinator.com"
+          "domain": "github.com"
         },
         {
           "key": "hackernews:3",
-          "title": "Claude Conjectures",
-          "url": "https://www.anthropic.com/conjectures",
-          "score_label": "▲ 560 · 💬 329",
+          "title": "GPT‑Live‑1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "score_label": "▲ 425 · 💬 195",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "openai.com"
+        },
+        {
+          "key": "hackernews:4",
+          "title": "Three bugs in Anthropic's verified Rattle parser",
+          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+          "score_label": "▲ 406 · 💬 94",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "modulovalue.com"
+        },
+        {
+          "key": "hackernews:5",
+          "title": "Expanding our safeguards on AI research",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "score_label": "▲ 358 · 💬 318",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -336,36 +366,6 @@
           "meta": "",
           "trend": "",
           "domain": "anthropic.com"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "1Password autofill leaked name, email and partial card numbers",
-          "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-          "score_label": "▲ 422 · 💬 208",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "terra.security"
-        },
-        {
-          "key": "hackernews:5",
-          "title": "Gmail \"Send as\" for third-party accounts is staying",
-          "url": "https://support.google.com/mail/answer/17101213?hl=en",
-          "score_label": "▲ 218 · 💬 93",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "support.google.com"
         }
       ]
     },
@@ -376,6 +376,38 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
+          "url": "https://www.solidot.org/story?sid=86206",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-18",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "英国手语新增 100 个 AI 相关词汇",
+          "url": "https://www.solidot.org/story?sid=86201",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-18",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
           "title": "男子从电竞酒店盗窃逾 70 根内存条",
           "url": "https://www.solidot.org/story?sid=86200",
           "score_label": "",
@@ -391,7 +423,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:4",
           "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
           "url": "https://sspai.com/post/120954",
           "score_label": "",
@@ -407,7 +439,7 @@
           "domain": "sspai.com"
         },
         {
-          "key": "ai_zh:3",
+          "key": "ai_zh:5",
           "title": "Adobe 为其应用加入生成式 AI 关闭开关",
           "url": "https://www.solidot.org/story?sid=86197",
           "score_label": "",
@@ -421,38 +453,6 @@
           "meta": "📅 2026-12-17",
           "trend": "",
           "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "Google 将允许美国学校退出 AI Mode",
-          "url": "https://www.solidot.org/story?sid=86191",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-17",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
-          "url": "https://sspai.com/post/120090",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-17",
-          "trend": "",
-          "domain": "sspai.com"
         }
       ]
     },
@@ -465,7 +465,7 @@
           "key": "juejin:1",
           "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
           "url": "https://juejin.cn/post/7637856870833635343",
-          "score_label": "👍 587",
+          "score_label": "👍 588",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -479,7 +479,7 @@
           "key": "juejin:2",
           "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
           "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 312",
+          "score_label": "👍 313",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -493,7 +493,7 @@
           "key": "juejin:3",
           "title": " 2028编程圈很火的10个Skills",
           "url": "https://juejin.cn/post/7695999629460029466",
-          "score_label": "👍 151",
+          "score_label": "👍 156",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -505,9 +505,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
-          "url": "https://juejin.cn/post/7686407614478893108",
-          "score_label": "👍 72",
+          "title": "2026，程序员的时代拐点到了",
+          "url": "https://juejin.cn/post/7694882064269967375",
+          "score_label": "👍 75",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -519,9 +519,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "Codex + 6.3 Astra 干活实在太猛了！",
-          "url": "https://juejin.cn/post/7718345954395062287",
-          "score_label": "👍 56",
+          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
+          "url": "https://juejin.cn/post/7686407614478893108",
+          "score_label": "👍 72",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
