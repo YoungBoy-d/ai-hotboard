@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "weekday": "周六",
+  "date": "2026-12-20",
+  "weekday": "周日",
   "editorial": [],
   "sources": [
     {
@@ -27,26 +27,9 @@
         },
         {
           "key": "hf:2",
-          "title": "black-forest-labs/FLUX.1-dev",
-          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 291.2k · 👍 16.3k",
-          "extra": "",
-          "source": "hf",
-          "source_label": "HuggingFace 模型",
-          "summary": "",
-          "tags": [
-            "CV·生成",
-            "开源"
-          ],
-          "meta": "作者 · black-forest-labs  ·  框架 · diffusers  ·  许可 · other",
-          "trend": "",
-          "domain": "huggingface.co"
-        },
-        {
-          "key": "hf:3",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.4M · 👍 16.2k",
+          "score_label": "⬇ 3.4M · 👍 16.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -56,6 +39,23 @@
             "开源"
           ],
           "meta": "作者 · Lightricks  ·  框架 · diffusion-single-file  ·  许可 · other",
+          "trend": "",
+          "domain": "huggingface.co"
+        },
+        {
+          "key": "hf:3",
+          "title": "black-forest-labs/FLUX.1-dev",
+          "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
+          "score_label": "⬇ 290.8k · 👍 16.3k",
+          "extra": "",
+          "source": "hf",
+          "source_label": "HuggingFace 模型",
+          "summary": "",
+          "tags": [
+            "CV·生成",
+            "开源"
+          ],
+          "meta": "作者 · black-forest-labs  ·  框架 · diffusers  ·  许可 · other",
           "trend": "",
           "domain": "huggingface.co"
         },
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 352.5k · 👍 11.9k",
+          "score_label": "⬇ 349.8k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -199,26 +199,26 @@
       "items": [
         {
           "key": "github:1",
-          "title": "mattpocock/skills",
-          "url": "https://github.com/mattpocock/skills",
-          "score_label": "★ 1,243 stars today · ★ 352,277 总",
+          "title": "sickn33/agentic-awesome-skills",
+          "url": "https://github.com/sickn33/agentic-awesome-skills",
+          "score_label": "★ 91 stars today · ★ 52,292 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Shell"
+            "Python"
           ],
-          "meta": "语言 · Shell",
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:2",
-          "title": "openai/plugins",
-          "url": "https://github.com/openai/plugins",
-          "score_label": "★ 1,136 stars today · ★ 12,094 总",
+          "title": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "score_label": "★ 21 stars today · ★ 532 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -233,18 +233,18 @@
         },
         {
           "key": "github:3",
-          "title": "google-gemini/gemini-skills",
-          "url": "https://github.com/google-gemini/gemini-skills",
-          "score_label": "★ 718 stars today · ★ 6,679 总",
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "score_label": "★ 1,170 stars today · ★ 353,248 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Python"
+            "Shell"
           ],
-          "meta": "语言 · Python",
+          "meta": "语言 · Shell",
           "trend": "",
           "domain": "github.com"
         },
@@ -252,7 +252,7 @@
           "key": "github:4",
           "title": "commaai/openpilot",
           "url": "https://github.com/commaai/openpilot",
-          "score_label": "★ 719 stars today · ★ 65,910 总",
+          "score_label": "★ 382 stars today · ★ 66,270 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -267,18 +267,18 @@
         },
         {
           "key": "github:5",
-          "title": "shanraisshan/claude-code-best-practice",
-          "url": "https://github.com/shanraisshan/claude-code-best-practice",
-          "score_label": "★ 1,184 stars today · ★ 73,748 总",
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "score_label": "★ 595 stars today · ★ 11,209 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "HTML"
+            "Rust"
           ],
-          "meta": "语言 · HTML",
+          "meta": "语言 · Rust",
           "trend": "",
           "domain": "github.com"
         }
@@ -291,9 +291,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Gemini Helium",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "score_label": "▲ 656 · 💬 544",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "score_label": "▲ 2265 · 💬 770",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -303,13 +303,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "blog.google"
+          "domain": "twitter.com"
         },
         {
           "key": "hackernews:2",
-          "title": "Anthropic's Rattle Language",
-          "url": "https://github.com/anthropics/rattle",
-          "score_label": "▲ 626 · 💬 372",
+          "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+          "url": "https://github.com/the-shop/mitnc",
+          "score_label": "▲ 1814 · 💬 431",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -323,9 +323,9 @@
         },
         {
           "key": "hackernews:3",
-          "title": "GPT‑Live‑1.2 with full-duplex video",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-          "score_label": "▲ 425 · 💬 195",
+          "title": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "score_label": "▲ 647 · 💬 294",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -335,13 +335,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "openai.com"
+          "domain": "lukasschwab.me"
         },
         {
           "key": "hackernews:4",
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-          "score_label": "▲ 406 · 💬 94",
+          "title": "City Wikis could make the internet kinda fun again",
+          "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+          "score_label": "▲ 243 · 💬 75",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -349,13 +349,13 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "modulovalue.com"
+          "domain": "weirdgloop.org"
         },
         {
           "key": "hackernews:5",
-          "title": "Expanding our safeguards on AI research",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "score_label": "▲ 358 · 💬 318",
+          "title": "Notes from atop the A.I. summit",
+          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+          "score_label": "▲ 237 · 💬 133",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -365,7 +365,7 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "anthropic.com"
+          "domain": "idlewords.com"
         }
       ]
     },
@@ -376,6 +376,38 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "中国开始允许大学师生合规访问 Google 等网站",
+          "url": "https://www.solidot.org/story?sid=86213",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-19",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+          "url": "https://www.solidot.org/story?sid=86212",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-19",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
           "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
           "url": "https://www.solidot.org/story?sid=86206",
           "score_label": "",
@@ -391,7 +423,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:4",
           "title": "英国手语新增 100 个 AI 相关词汇",
           "url": "https://www.solidot.org/story?sid=86201",
           "score_label": "",
@@ -407,7 +439,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:3",
+          "key": "ai_zh:5",
           "title": "男子从电竞酒店盗窃逾 70 根内存条",
           "url": "https://www.solidot.org/story?sid=86200",
           "score_label": "",
@@ -419,38 +451,6 @@
             "Solidot"
           ],
           "meta": "📅 2026-12-18",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
-          "url": "https://sspai.com/post/120954",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-18",
-          "trend": "",
-          "domain": "sspai.com"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "Adobe 为其应用加入生成式 AI 关闭开关",
-          "url": "https://www.solidot.org/story?sid=86197",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-17",
           "trend": "",
           "domain": "solidot.org"
         }
@@ -479,7 +479,7 @@
           "key": "juejin:2",
           "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
           "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 313",
+          "score_label": "👍 315",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -493,7 +493,7 @@
           "key": "juejin:3",
           "title": " 2028编程圈很火的10个Skills",
           "url": "https://juejin.cn/post/7695999629460029466",
-          "score_label": "👍 156",
+          "score_label": "👍 157",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -507,7 +507,7 @@
           "key": "juejin:4",
           "title": "2026，程序员的时代拐点到了",
           "url": "https://juejin.cn/post/7694882064269967375",
-          "score_label": "👍 75",
+          "score_label": "👍 77",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
