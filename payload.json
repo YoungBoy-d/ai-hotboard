@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "weekday": "周一",
+  "date": "2026-12-22",
+  "weekday": "周二",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 3.5M · 👍 21.6k",
+          "score_label": "⬇ 3.4M · 👍 21.6k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.4M · 👍 16.6k",
+          "score_label": "⬇ 3.5M · 👍 16.7k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 287.3k · 👍 16.3k",
+          "score_label": "⬇ 282.1k · 👍 16.3k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -63,7 +63,7 @@
           "key": "hf:4",
           "title": "deepseek-ai/DeepSeek-R1",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "score_label": "⬇ 2.2M · 👍 13.7k",
+          "score_label": "⬇ 2.3M · 👍 13.7k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 343.6k · 👍 11.9k",
+          "score_label": "⬇ 341.3k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -102,60 +102,43 @@
       "items": [
         {
           "key": "arxiv:1",
-          "title": "CaRP: Confidence and Reliability in Parsing",
-          "url": "http://arxiv.org/abs/2612.31361v1",
+          "title": "ORACLE: Offline Reinforcement Learning for Agentic RAG with Cost-Aware Lyapunov Control in Education",
+          "url": "http://arxiv.org/abs/2612.34804v1",
           "score_label": "",
-          "extra": "cs.LG",
+          "extra": "cs.AI",
           "source": "arxiv",
           "source_label": "arXiv 论文",
           "summary": "",
           "tags": [
             "论文",
-            "ML"
+            "AI",
+            "NLP"
           ],
-          "meta": "作者 · Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey  ·  📅 2026-12-18  ·  📄 PDF",
+          "meta": "作者 · Hyojun Ahn, Emily Jimin Roh, Hyowoon Seo  ·  📅 2026-12-21  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
           "key": "arxiv:2",
-          "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
-          "url": "http://arxiv.org/abs/2612.31360v1",
+          "title": "Conditional Gains from Large Language Model Responses in Estimating Depressive Symptoms among Older Adults",
+          "url": "http://arxiv.org/abs/2612.34799v1",
           "score_label": "",
-          "extra": "cs.CV",
+          "extra": "cs.CL",
           "source": "arxiv",
           "source_label": "arXiv 论文",
           "summary": "",
           "tags": [
             "论文",
-            "CV",
-            "ML"
+            "NLP"
           ],
-          "meta": "作者 · Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat  ·  📅 2026-12-18  ·  📄 PDF",
+          "meta": "作者 · Namwoo Kim, Yoonjin Yoon  ·  📅 2026-12-21  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
           "key": "arxiv:3",
-          "title": "Optimal Sequential Calibration",
-          "url": "http://arxiv.org/abs/2612.31356v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML"
-          ],
-          "meta": "作者 · Georgy Noarov  ·  📅 2026-12-18  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:4",
-          "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "url": "http://arxiv.org/abs/2612.31348v1",
+          "title": "Compositional Diffusion with Maximal-Noise Transitions for Long-Horizon Planning",
+          "url": "http://arxiv.org/abs/2612.34797v1",
           "score_label": "",
           "extra": "cs.LG",
           "source": "arxiv",
@@ -164,27 +147,44 @@
           "tags": [
             "论文",
             "ML",
-            "math.DG"
+            "AI"
           ],
-          "meta": "作者 · Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli  ·  📅 2026-12-18  ·  📄 PDF",
+          "meta": "作者 · Kyowoon Lee, Haedong Jeong  ·  📅 2026-12-21  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
-          "key": "arxiv:5",
-          "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-          "url": "http://arxiv.org/abs/2612.31345v1",
+          "key": "arxiv:4",
+          "title": "ARTS: Autoregressive Reconstruction of Hidden Trees in Particle Physics and Beyond",
+          "url": "http://arxiv.org/abs/2612.34796v1",
           "score_label": "",
-          "extra": "cs.RO",
+          "extra": "cs.LG",
           "source": "arxiv",
           "source_label": "arXiv 论文",
           "summary": "",
           "tags": [
             "论文",
-            "机器人",
+            "ML",
+            "physics.data-an"
+          ],
+          "meta": "作者 · Shichen Zhou, Runxiang Wang, Kai Li  ·  📅 2026-12-21  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:5",
+          "title": "Constitution-grounded RLAIF for Efficient Small-Model Safety Moderation",
+          "url": "http://arxiv.org/abs/2612.34794v1",
+          "score_label": "",
+          "extra": "cs.AI",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
             "AI"
           ],
-          "meta": "作者 · Rui Li, Zexin He, Chengkai Jin  ·  📅 2026-12-18  ·  📄 PDF",
+          "meta": "作者 · Sangho Kim, Jae Sang Rho, Hyekyung Ryu  ·  📅 2026-12-21  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         }
@@ -197,43 +197,9 @@
       "items": [
         {
           "key": "github:1",
-          "title": "HiveForensics-AI/knolo-core",
-          "url": "https://github.com/HiveForensics-AI/knolo-core",
-          "score_label": "★ 327 stars today · ★ 979 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "JavaScript"
-          ],
-          "meta": "语言 · JavaScript",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:2",
-          "title": "antirez/ds4",
-          "url": "https://github.com/antirez/ds4",
-          "score_label": "★ 202 stars today · ★ 25,137 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "C"
-          ],
-          "meta": "语言 · C",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:3",
           "title": "sickn33/agentic-awesome-skills",
           "url": "https://github.com/sickn33/agentic-awesome-skills",
-          "score_label": "★ 613 stars today · ★ 53,022 总",
+          "score_label": "★ 753 stars today · ★ 53,758 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -247,10 +213,44 @@
           "domain": "github.com"
         },
         {
+          "key": "github:2",
+          "title": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "score_label": "★ 1,134 stars today · ★ 4,403 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "TypeScript"
+          ],
+          "meta": "语言 · TypeScript",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:3",
+          "title": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "score_label": "★ 793 stars today · ★ 12,797 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Rust"
+          ],
+          "meta": "语言 · Rust",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
           "key": "github:4",
-          "title": "SnailSploit/Claude-Red",
-          "url": "https://github.com/SnailSploit/Claude-Red",
-          "score_label": "★ 188 stars today · ★ 13,128 总",
+          "title": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "score_label": "★ 678 stars today · ★ 12,128 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -265,18 +265,18 @@
         },
         {
           "key": "github:5",
-          "title": "fastrepl/anarlog",
-          "url": "https://github.com/fastrepl/anarlog",
-          "score_label": "★ 533 stars today · ★ 12,010 总",
+          "title": "scenario-labs/skills",
+          "url": "https://github.com/scenario-labs/skills",
+          "score_label": "★ 115 stars today · ★ 5,864 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Rust"
+            "Python"
           ],
-          "meta": "语言 · Rust",
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         }
@@ -289,9 +289,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Block Anthropic traffic from your websites",
-          "url": "https://github.com/LEXUGE/robotic",
-          "score_label": "▲ 1523 · 💬 617",
+          "title": "Upload your agent logs to accelerate open-source LLM research",
+          "url": "https://commontraces.org/",
+          "score_label": "▲ 660 · 💬 240",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -301,13 +301,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "github.com"
+          "domain": "commontraces.org"
         },
         {
           "key": "hackernews:2",
-          "title": "Goodbye, Anthropic",
-          "url": "https://verne.sh/goodbye-anthropic/",
-          "score_label": "▲ 1151 · 💬 560",
+          "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "score_label": "▲ 486 · 💬 187",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -317,55 +317,49 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "verne.sh"
+          "domain": "mutable.cc"
         },
         {
           "key": "hackernews:3",
-          "title": "I got a live feed of everyone's Gemini chat titles",
-          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "score_label": "▲ 652 · 💬 174",
+          "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+          "url": "https://twitter.com/littmath/status/2135122318204526837",
+          "score_label": "▲ 438 · 💬 85",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "paul.koeck.dev"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "score_label": "▲ 541 · 💬 186",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "danclark.org"
-        },
-        {
-          "key": "hackernews:5",
-          "title": "Anthropic's developer backlash has officially broken a GitHub record",
-          "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
-          "score_label": "▲ 453 · 💬 202",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
           "domain": "twitter.com"
+        },
+        {
+          "key": "hackernews:4",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "score_label": "▲ 349 · 💬 58",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "simonwillison.net"
+        },
+        {
+          "key": "hackernews:5",
+          "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+          "url": "https://news.ycombinator.com/item?id=51000903",
+          "score_label": "▲ 293 · 💬 49",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "news.ycombinator.com"
         }
       ]
     },
@@ -376,8 +370,24 @@
       "items": [
         {
           "key": "ai_zh:1",
-          "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
-          "url": "https://sspai.com/post/121121",
+          "title": "Anthropic 对模型的安全限制引发广泛争议",
+          "url": "https://www.solidot.org/story?sid=86229",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-22",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
+          "url": "https://sspai.com/post/120416",
           "score_label": "",
           "extra": "少数派",
           "source": "ai_zh",
@@ -386,30 +396,14 @@
           "tags": [
             "少数派"
           ],
-          "meta": "📅 2026-12-20",
+          "meta": "📅 2026-12-22",
           "trend": "",
           "domain": "sspai.com"
         },
         {
-          "key": "ai_zh:2",
-          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-          "url": "https://www.solidot.org/story?sid=86212",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-19",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
           "key": "ai_zh:3",
-          "title": "Anthropic 提供 1 亿美元去验证 AI 生成的生物学猜想",
-          "url": "https://www.solidot.org/story?sid=86206",
+          "title": "2026 年度汉字是“智”",
+          "url": "https://www.solidot.org/story?sid=86227",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -418,41 +412,41 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-18",
+          "meta": "📅 2026-12-22",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:4",
-          "title": "英国手语新增 100 个 AI 相关词汇",
-          "url": "https://www.solidot.org/story?sid=86201",
+          "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+          "url": "https://sspai.com/post/121051",
           "score_label": "",
-          "extra": "Solidot",
+          "extra": "少数派",
           "source": "ai_zh",
           "source_label": "中文 AI 资讯",
           "summary": "",
           "tags": [
-            "Solidot"
+            "少数派"
           ],
-          "meta": "📅 2026-12-18",
+          "meta": "📅 2026-12-22",
           "trend": "",
-          "domain": "solidot.org"
+          "domain": "sspai.com"
         },
         {
           "key": "ai_zh:5",
-          "title": "男子从电竞酒店盗窃逾 70 根内存条",
-          "url": "https://www.solidot.org/story?sid=86200",
+          "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+          "url": "https://sspai.com/post/121210",
           "score_label": "",
-          "extra": "Solidot",
+          "extra": "少数派",
           "source": "ai_zh",
           "source_label": "中文 AI 资讯",
           "summary": "",
           "tags": [
-            "Solidot"
+            "少数派"
           ],
-          "meta": "📅 2026-12-18",
+          "meta": "📅 2026-12-22",
           "trend": "",
-          "domain": "solidot.org"
+          "domain": "sspai.com"
         }
       ]
     },
@@ -463,9 +457,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
-          "url": "https://juejin.cn/post/7637856870833635343",
-          "score_label": "👍 588",
+          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
+          "url": "https://juejin.cn/post/7685276242113019938",
+          "score_label": "👍 325",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -477,9 +471,9 @@
         },
         {
           "key": "juejin:2",
-          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
-          "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 320",
+          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
+          "url": "https://juejin.cn/post/7711308296166129698",
+          "score_label": "👍 145",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -491,9 +485,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "Qwen4 被嘲笑了！国模被啥锁死了？",
-          "url": "https://juejin.cn/post/7706826190912880680",
-          "score_label": "👍 91",
+          "title": "2026，程序员的时代拐点到了",
+          "url": "https://juejin.cn/post/7694882064269967375",
+          "score_label": "👍 82",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -505,9 +499,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "2026，程序员的时代拐点到了",
-          "url": "https://juejin.cn/post/7694882064269967375",
-          "score_label": "👍 81",
+          "title": "曾经的天才程序员，如今沦为了不会写代码的废物",
+          "url": "https://juejin.cn/post/7720563847578861606",
+          "score_label": "👍 38",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -519,9 +513,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "WorkBuddy 最值得落地的 10 个技能，效率直接翻倍",
-          "url": "https://juejin.cn/post/7686407614478893108",
-          "score_label": "👍 73",
+          "title": "当 99% 的代码由 AI 编写，Code Review 该怎么做？",
+          "url": "https://juejin.cn/post/7714193142933340198",
+          "score_label": "👍 36",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
