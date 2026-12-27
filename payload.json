@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "weekday": "周六",
+  "date": "2026-12-27",
+  "weekday": "周日",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 3.2M · 👍 21.6k",
+          "score_label": "⬇ 3.1M · 👍 21.6k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.7M · 👍 17.3k",
+          "score_label": "⬇ 3.8M · 👍 17.5k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 236.0k · 👍 16.4k",
+          "score_label": "⬇ 235.6k · 👍 16.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "moonshotai/Kimi-K3",
           "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 326.0k · 👍 11.9k",
+          "score_label": "⬇ 320.3k · 👍 11.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -198,43 +198,77 @@
       "items": [
         {
           "key": "github:1",
-          "title": "ccch1mneyyy/dsh-Go",
-          "url": "https://github.com/ccch1mneyyy/dsh-Go",
-          "score_label": "★ 2,375 stars today · ★ 78,441 总",
+          "title": "Thysrael/Horizon",
+          "url": "https://github.com/Thysrael/Horizon",
+          "score_label": "★ 1,276 stars today · ★ 20,001 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Dart"
+            "Python"
           ],
-          "meta": "语言 · Dart",
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:2",
-          "title": "google-gemini/demolab",
-          "url": "https://github.com/google-gemini/demolab",
-          "score_label": "★ 870 stars today · ★ 10,349 总",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "score_label": "★ 1,299 stars today · ★ 173,322 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "JavaScript"
+            "Python"
           ],
-          "meta": "语言 · JavaScript",
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:3",
+          "title": "kalil0321/reverse-api-engineer",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "score_label": "★ 1,380 stars today · ★ 13,288 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Python"
+          ],
+          "meta": "语言 · Python",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:4",
+          "title": "anthropics/claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "score_label": "★ 253 stars today · ★ 11,094 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "TypeScript"
+          ],
+          "meta": "语言 · TypeScript",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:5",
           "title": "alibaba/open-code-review",
           "url": "https://github.com/alibaba/open-code-review",
-          "score_label": "★ 469 stars today · ★ 61,379 总",
+          "score_label": "★ 433 stars today · ★ 62,009 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -244,40 +278,6 @@
             "Go"
           ],
           "meta": "语言 · Go",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:4",
-          "title": "mlflow/mlflow",
-          "url": "https://github.com/mlflow/mlflow",
-          "score_label": "★ 69 stars today · ★ 30,408 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "Python"
-          ],
-          "meta": "语言 · Python",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:5",
-          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "score_label": "★ 1,962 stars today · ★ 172,071 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "Python"
-          ],
-          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         }
@@ -290,9 +290,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Open-source AI backers are organizing for a Washington fight",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "score_label": "▲ 1916 · 💬 692",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "score_label": "▲ 961 · 💬 386",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -302,71 +302,63 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "semafor.com"
+          "domain": "epoch.ai"
         },
         {
           "key": "hackernews:2",
-          "title": "The Grug Brained Developer (2022)",
-          "url": "https://grugbrain.dev/",
-          "score_label": "▲ 629 · 💬 199",
+          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+          "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+          "score_label": "▲ 214 · 💬 58",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "grugbrain.dev"
+          "domain": "archaeologymag.com"
         },
         {
           "key": "hackernews:3",
-          "title": "Inference Cooperative",
-          "url": "https://docs.inference.coop/",
-          "score_label": "▲ 349 · 💬 119",
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "score_label": "▲ 182 · 💬 82",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "docs.inference.coop"
+          "domain": "stepsecurity.io"
         },
         {
           "key": "hackernews:4",
-          "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-          "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-          "score_label": "▲ 328 · 💬 206",
+          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+          "score_label": "▲ 153 · 💬 37",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "twitter.com"
+          "domain": "lesswrong.com"
         },
         {
           "key": "hackernews:5",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "score_label": "▲ 292 · 💬 201",
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org/",
+          "score_label": "▲ 85 · 💬 13",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "news.ycombinator.com"
+          "domain": "osaidefense.org"
         }
       ]
     },
@@ -464,20 +456,6 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
-          "url": "https://juejin.cn/post/7637856870833635343",
-          "score_label": "👍 593",
-          "extra": "",
-          "source": "juejin",
-          "source_label": "掘金 AI",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "juejin.cn"
-        },
-        {
-          "key": "juejin:2",
           "title": "记录一种很新的大屏开发方式",
           "url": "https://juejin.cn/post/7687436260063100963",
           "score_label": "👍 176",
@@ -491,10 +469,24 @@
           "domain": "juejin.cn"
         },
         {
+          "key": "juejin:2",
+          "title": " 2028编程圈很火的10个Skills",
+          "url": "https://juejin.cn/post/7695999629460029466",
+          "score_label": "👍 174",
+          "extra": "",
+          "source": "juejin",
+          "source_label": "掘金 AI",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "juejin.cn"
+        },
+        {
           "key": "juejin:3",
           "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
           "url": "https://juejin.cn/post/7711308296166129698",
-          "score_label": "👍 165",
+          "score_label": "👍 167",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -506,9 +498,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "Spring AI Alibaba已停更了，Java还有希望吗？",
-          "url": "https://juejin.cn/post/7693821701955567670",
-          "score_label": "👍 117",
+          "title": "后台管理框架存活率大调查（2026版）",
+          "url": "https://juejin.cn/post/7694016286322556969",
+          "score_label": "👍 100",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -520,9 +512,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "后台管理框架存活率大调查（2026版）",
-          "url": "https://juejin.cn/post/7694016286322556969",
-          "score_label": "👍 99",
+          "title": "用了这 Skill，前端兄弟都觉得好",
+          "url": "https://juejin.cn/post/7708682938188578854",
+          "score_label": "👍 94",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
