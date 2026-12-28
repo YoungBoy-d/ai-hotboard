@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-27",
-  "weekday": "周日",
+  "date": "2026-12-28",
+  "weekday": "周一",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 3.1M · 👍 21.6k",
+          "score_label": "⬇ 3.1M · 👍 21.7k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.8M · 👍 17.5k",
+          "score_label": "⬇ 3.8M · 👍 17.6k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 235.6k · 👍 16.4k",
+          "score_label": "⬇ 235.9k · 👍 16.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -78,9 +78,9 @@
         },
         {
           "key": "hf:5",
-          "title": "moonshotai/Kimi-K3",
-          "url": "https://huggingface.co/moonshotai/Kimi-K3",
-          "score_label": "⬇ 320.3k · 👍 11.9k",
+          "title": "Qwen/Qwen4-35B-A3B",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "score_label": "⬇ 567.5k · 👍 12.0k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -89,7 +89,7 @@
             "image-text-to-text",
             "开源"
           ],
-          "meta": "作者 · moonshotai  ·  框架 · transformers  ·  许可 · other",
+          "meta": "作者 · Qwen  ·  框架 · transformers  ·  许可 · apache-2.0",
           "trend": "",
           "domain": "huggingface.co"
         }
@@ -200,7 +200,7 @@
           "key": "github:1",
           "title": "Thysrael/Horizon",
           "url": "https://github.com/Thysrael/Horizon",
-          "score_label": "★ 1,276 stars today · ★ 20,001 总",
+          "score_label": "★ 1,579 stars today · ★ 21,819 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -215,9 +215,9 @@
         },
         {
           "key": "github:2",
-          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "score_label": "★ 1,299 stars today · ★ 173,322 总",
+          "title": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "score_label": "★ 1,913 stars today · ★ 127,632 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -232,9 +232,9 @@
         },
         {
           "key": "github:3",
-          "title": "kalil0321/reverse-api-engineer",
-          "url": "https://github.com/kalil0321/reverse-api-engineer",
-          "score_label": "★ 1,380 stars today · ★ 13,288 总",
+          "title": "sergebulaev/linkedin-skills",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "score_label": "★ 675 stars today · ★ 8,376 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -249,35 +249,35 @@
         },
         {
           "key": "github:4",
-          "title": "anthropics/claude-code-action",
-          "url": "https://github.com/anthropics/claude-code-action",
-          "score_label": "★ 253 stars today · ★ 11,094 总",
+          "title": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "score_label": "★ 963 stars today · ★ 87,632 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "TypeScript"
+            "Python"
           ],
-          "meta": "语言 · TypeScript",
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:5",
-          "title": "alibaba/open-code-review",
-          "url": "https://github.com/alibaba/open-code-review",
-          "score_label": "★ 433 stars today · ★ 62,009 总",
+          "title": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab",
+          "score_label": "★ 504 stars today · ★ 11,506 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Go"
+            "JavaScript"
           ],
-          "meta": "语言 · Go",
+          "meta": "语言 · JavaScript",
           "trend": "",
           "domain": "github.com"
         }
@@ -290,9 +290,25 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "score_label": "▲ 961 · 💬 386",
+          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "score_label": "▲ 1133 · 💬 323",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "twitter.com"
+        },
+        {
+          "key": "hackernews:2",
+          "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "score_label": "▲ 401 · 💬 310",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -305,38 +321,26 @@
           "domain": "epoch.ai"
         },
         {
-          "key": "hackernews:2",
-          "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-          "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-          "score_label": "▲ 214 · 💬 58",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "archaeologymag.com"
-        },
-        {
           "key": "hackernews:3",
-          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-          "score_label": "▲ 182 · 💬 82",
+          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+          "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "score_label": "▲ 311 · 💬 266",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [],
+          "tags": [
+            "热议"
+          ],
           "meta": "",
           "trend": "",
-          "domain": "stepsecurity.io"
+          "domain": "twitter.com"
         },
         {
           "key": "hackernews:4",
-          "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-          "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-          "score_label": "▲ 153 · 💬 37",
+          "title": "AI in 2050: Three obsessions and a utopia",
+          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+          "score_label": "▲ 117 · 💬 65",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -344,13 +348,13 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "lesswrong.com"
+          "domain": "royalsociety.org"
         },
         {
           "key": "hackernews:5",
-          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-          "url": "https://osaidefense.org/",
-          "score_label": "▲ 85 · 💬 13",
+          "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+          "url": "https://arxiv.org/abs/2612.32252",
+          "score_label": "▲ 92 · 💬 43",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -358,7 +362,7 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "osaidefense.org"
+          "domain": "arxiv.org"
         }
       ]
     },
@@ -369,8 +373,8 @@
       "items": [
         {
           "key": "ai_zh:1",
-          "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
-          "url": "https://www.solidot.org/story?sid=86255",
+          "title": "Claude 客户端包含类木马的功能",
+          "url": "https://www.solidot.org/story?sid=86271",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -379,30 +383,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-25",
+          "meta": "📅 2026-12-28",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:2",
-          "title": "大语言模型会在患者抵触时放弃安全医疗建议",
-          "url": "https://www.solidot.org/story?sid=86253",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-25",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
-          "url": "https://sspai.com/post/121513",
+          "title": "派早报：国补带动销售超 2.4 万亿，将优化实施机制",
+          "url": "https://sspai.com/post/121734",
           "score_label": "",
           "extra": "少数派",
           "source": "ai_zh",
@@ -411,14 +399,14 @@
           "tags": [
             "少数派"
           ],
-          "meta": "📅 2026-12-25",
+          "meta": "📅 2026-12-27",
           "trend": "",
           "domain": "sspai.com"
         },
         {
-          "key": "ai_zh:4",
-          "title": "Anthropic 新模型拒绝回答数学问题",
-          "url": "https://www.solidot.org/story?sid=86251",
+          "key": "ai_zh:3",
+          "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+          "url": "https://www.solidot.org/story?sid=86269",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -427,25 +415,41 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-24",
+          "meta": "📅 2026-12-27",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:4",
+          "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+          "url": "https://www.solidot.org/story?sid=86267",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-27",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:5",
-          "title": "荷兰禁售 Meta 智能眼镜",
-          "url": "https://www.solidot.org/story?sid=86250",
+          "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+          "url": "https://sspai.com/post/121442",
           "score_label": "",
-          "extra": "Solidot",
+          "extra": "少数派",
           "source": "ai_zh",
           "source_label": "中文 AI 资讯",
           "summary": "",
           "tags": [
-            "Solidot"
+            "少数派"
           ],
-          "meta": "📅 2026-12-24",
+          "meta": "📅 2026-12-27",
           "trend": "",
-          "domain": "solidot.org"
+          "domain": "sspai.com"
         }
       ]
     },
@@ -456,9 +460,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "记录一种很新的大屏开发方式",
-          "url": "https://juejin.cn/post/7687436260063100963",
-          "score_label": "👍 176",
+          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
+          "url": "https://juejin.cn/post/7685276242113019938",
+          "score_label": "👍 357",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -470,9 +474,9 @@
         },
         {
           "key": "juejin:2",
-          "title": " 2028编程圈很火的10个Skills",
-          "url": "https://juejin.cn/post/7695999629460029466",
-          "score_label": "👍 174",
+          "title": "为什么越来越多人用 Pi ？ - 苏三说技术",
+          "url": "https://juejin.cn/post/7673855455463800847",
+          "score_label": "👍 336",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -484,9 +488,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
-          "url": "https://juejin.cn/post/7711308296166129698",
-          "score_label": "👍 167",
+          "title": "记录一种很新的大屏开发方式",
+          "url": "https://juejin.cn/post/7687436260063100963",
+          "score_label": "👍 177",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -498,9 +502,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "后台管理框架存活率大调查（2026版）",
-          "url": "https://juejin.cn/post/7694016286322556969",
-          "score_label": "👍 100",
+          "title": " 2028编程圈很火的10个Skills",
+          "url": "https://juejin.cn/post/7695999629460029466",
+          "score_label": "👍 175",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -512,9 +516,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "用了这 Skill，前端兄弟都觉得好",
-          "url": "https://juejin.cn/post/7708682938188578854",
-          "score_label": "👍 94",
+          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
+          "url": "https://juejin.cn/post/7711308296166129698",
+          "score_label": "👍 168",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
