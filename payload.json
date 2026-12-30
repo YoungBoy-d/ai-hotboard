@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-29",
-  "weekday": "周二",
+  "date": "2026-12-30",
+  "weekday": "周三",
   "editorial": [],
   "sources": [
     {
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.8M · 👍 17.8k",
+          "score_label": "⬇ 3.9M · 👍 18.0k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "score_label": "⬇ 582.7k · 👍 12.2k",
+          "score_label": "⬇ 600.7k · 👍 12.4k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -102,8 +102,26 @@
       "items": [
         {
           "key": "arxiv:1",
-          "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
-          "url": "http://arxiv.org/abs/2612.44685v1",
+          "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+          "url": "http://arxiv.org/abs/2612.47187v1",
+          "score_label": "",
+          "extra": "cs.LG",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "ML",
+            "AI"
+          ],
+          "meta": "作者 · Yuxuan Wu, Gus Xia  ·  📅 2026-12-29  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:2",
+          "title": "Toner: Improving Muon and AdamW with Input Geometry",
+          "url": "http://arxiv.org/abs/2612.47176v1",
           "score_label": "",
           "extra": "cs.LG",
           "source": "arxiv",
@@ -113,50 +131,14 @@
             "论文",
             "ML"
           ],
-          "meta": "作者 · Jiarun Liu, Yutang Ge, Xueqing Chen  ·  📅 2026-12-28  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:2",
-          "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
-          "url": "http://arxiv.org/abs/2612.44684v1",
-          "score_label": "",
-          "extra": "cs.NI",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "cs.NI",
-            "AI"
-          ],
-          "meta": "作者 · Raoul Raftopoulos, Giacomo Morabito  ·  📅 2026-12-28  ·  📄 PDF",
+          "meta": "作者 · Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang  ·  📅 2026-12-29  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
           "key": "arxiv:3",
-          "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
-          "url": "http://arxiv.org/abs/2612.44678v1",
-          "score_label": "",
-          "extra": "eess.SP",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "eess.SP",
-            "AI"
-          ],
-          "meta": "作者 · Bruno De Filippo, Carla Amatetti, Alessandro Vanelli-Coralli  ·  📅 2026-12-28  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:4",
-          "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
-          "url": "http://arxiv.org/abs/2612.44674v1",
+          "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+          "url": "http://arxiv.org/abs/2612.47173v1",
           "score_label": "",
           "extra": "cs.LG",
           "source": "arxiv",
@@ -165,26 +147,44 @@
           "tags": [
             "论文",
             "ML",
-            "NLP"
+            "math.DS"
           ],
-          "meta": "作者 · Georgios Syllas, Kosmas Kritsis, Georgios Paraskevopoulos  ·  📅 2026-12-28  ·  📄 PDF",
+          "meta": "作者 · Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong  ·  📅 2026-12-29  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
-          "key": "arxiv:5",
-          "title": "ModuleFit: Preserving Module Composition in Model Merge",
-          "url": "http://arxiv.org/abs/2612.44671v1",
+          "key": "arxiv:4",
+          "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+          "url": "http://arxiv.org/abs/2612.47170v1",
           "score_label": "",
-          "extra": "cs.AI",
+          "extra": "cs.RO",
           "source": "arxiv",
           "source_label": "arXiv 论文",
           "summary": "",
           "tags": [
             "论文",
+            "机器人",
             "AI"
           ],
-          "meta": "作者 · Ziheng Peng, Yan Hong, Jun Lan  ·  📅 2026-12-28  ·  📄 PDF",
+          "meta": "作者 · Dongda Li, Senem Velipasalar  ·  📅 2026-12-29  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:5",
+          "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+          "url": "http://arxiv.org/abs/2612.47169v1",
+          "score_label": "",
+          "extra": "cs.LG",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "ML"
+          ],
+          "meta": "作者 · Egor Surkov, Andrey Savochkin, Grigorii Gulii  ·  📅 2026-12-29  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         }
@@ -199,7 +199,7 @@
           "key": "github:1",
           "title": "Thysrael/Horizon",
           "url": "https://github.com/Thysrael/Horizon",
-          "score_label": "★ 1,853 stars today · ★ 23,092 总",
+          "score_label": "★ 1,197 stars today · ★ 24,201 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -216,7 +216,7 @@
           "key": "github:2",
           "title": "thisnick/agent-wechat",
           "url": "https://github.com/thisnick/agent-wechat",
-          "score_label": "★ 841 stars today · ★ 4,452 总",
+          "score_label": "★ 1,877 stars today · ★ 5,555 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -231,26 +231,9 @@
         },
         {
           "key": "github:3",
-          "title": "NVIDIA/warp",
-          "url": "https://github.com/NVIDIA/warp",
-          "score_label": "★ 680 stars today · ★ 8,869 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "Python"
-          ],
-          "meta": "语言 · Python",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:4",
-          "title": "lusor-ai/lusor",
-          "url": "https://github.com/lusor-ai/lusor",
-          "score_label": "★ 920 stars today · ★ 2,908 总",
+          "title": "shinyobjectz/raea",
+          "url": "https://github.com/shinyobjectz/raea",
+          "score_label": "★ 295 stars today · ★ 8,400 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -264,10 +247,27 @@
           "domain": "github.com"
         },
         {
+          "key": "github:4",
+          "title": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "score_label": "★ 280 stars today · ★ 96,884 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Go"
+          ],
+          "meta": "语言 · Go",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
           "key": "github:5",
-          "title": "yushui2022/Moltskin-Browser",
-          "url": "https://github.com/yushui2022/Moltskin-Browser",
-          "score_label": "★ 532 stars today · ★ 1,924 总",
+          "title": "Panniantong/Agent-Reach",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "score_label": "★ 1,676 stars today · ★ 130,772 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -289,41 +289,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Time to DeClaude",
-          "url": "https://de-claude.net/",
-          "score_label": "▲ 1637 · 💬 366",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "de-claude.net"
-        },
-        {
-          "key": "hackernews:2",
-          "title": "US launches airstrikes on Cuba",
-          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-          "score_label": "▲ 1039 · 💬 2171",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "apnews.com"
-        },
-        {
-          "key": "hackernews:3",
-          "title": "Check if Claude Desktop's hidden device check ran on your computer",
-          "url": "https://github.com/LayoutXML/Umber-Finch-check",
-          "score_label": "▲ 922 · 💬 320",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "url": "https://github.com/simeronAI/marlin",
+          "score_label": "▲ 510 · 💬 133",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -336,10 +304,10 @@
           "domain": "github.com"
         },
         {
-          "key": "hackernews:4",
-          "title": "Linux man-pages are no longer maintained due to lack of funding",
-          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-          "score_label": "▲ 771 · 💬 363",
+          "key": "hackernews:2",
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "score_label": "▲ 279 · 💬 129",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -349,23 +317,51 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "lwn.net"
+          "domain": "twitter.com"
+        },
+        {
+          "key": "hackernews:3",
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "score_label": "▲ 266 · 💬 33",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [],
+          "meta": "",
+          "trend": "",
+          "domain": "media.ccc.de"
+        },
+        {
+          "key": "hackernews:4",
+          "title": "ChatGPT is not your friend",
+          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+          "score_label": "▲ 185 · 💬 200",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "schwitzsplinters.blogspot.com"
         },
         {
           "key": "hackernews:5",
-          "title": "The Mind of a DeepSeek Engineer",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "score_label": "▲ 545 · 💬 266",
+          "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+          "url": "https://melb.now/",
+          "score_label": "▲ 116 · 💬 49",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
           "summary": "",
-          "tags": [
-            "热议"
-          ],
+          "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "fredgao.com"
+          "domain": "melb.now"
         }
       ]
     },
@@ -376,8 +372,8 @@
       "items": [
         {
           "key": "ai_zh:1",
-          "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
-          "url": "https://www.solidot.org/story?sid=86281",
+          "title": "AI 音乐人在 Spotify 上大量流失听众",
+          "url": "https://www.solidot.org/story?sid=86295",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -386,14 +382,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-29",
+          "meta": "📅 2026-12-30",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:2",
-          "title": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
-          "url": "https://sspai.com/post/121835",
+          "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
+          "url": "https://sspai.com/post/121914",
           "score_label": "",
           "extra": "少数派",
           "source": "ai_zh",
@@ -408,8 +404,8 @@
         },
         {
           "key": "ai_zh:3",
-          "title": "OpenSSH 10.7 释出",
-          "url": "https://www.solidot.org/story?sid=86280",
+          "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+          "url": "https://www.solidot.org/story?sid=86291",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -418,14 +414,14 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-28",
+          "meta": "📅 2026-12-29",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:4",
-          "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
-          "url": "https://www.solidot.org/story?sid=86278",
+          "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+          "url": "https://www.solidot.org/story?sid=86289",
           "score_label": "",
           "extra": "Solidot",
           "source": "ai_zh",
@@ -434,25 +430,25 @@
           "tags": [
             "Solidot"
           ],
-          "meta": "📅 2026-12-28",
+          "meta": "📅 2026-12-29",
           "trend": "",
           "domain": "solidot.org"
         },
         {
           "key": "ai_zh:5",
-          "title": "Claude 客户端包含类木马的功能",
-          "url": "https://www.solidot.org/story?sid=86271",
+          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+          "url": "https://sspai.com/post/121846",
           "score_label": "",
-          "extra": "Solidot",
+          "extra": "少数派",
           "source": "ai_zh",
           "source_label": "中文 AI 资讯",
           "summary": "",
           "tags": [
-            "Solidot"
+            "少数派"
           ],
-          "meta": "📅 2026-12-28",
+          "meta": "📅 2026-12-29",
           "trend": "",
-          "domain": "solidot.org"
+          "domain": "sspai.com"
         }
       ]
     },
@@ -463,9 +459,9 @@
       "items": [
         {
           "key": "juejin:1",
-          "title": "🔥🔥都 2026 年底了，你还没搞懂 Harness 到底是什么？",
-          "url": "https://juejin.cn/post/7713421043817349154",
-          "score_label": "👍 68",
+          "title": "Cursor 转 Codex 大半个月，聊聊我的真实感受",
+          "url": "https://juejin.cn/post/7637856870833635343",
+          "score_label": "👍 594",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -477,9 +473,9 @@
         },
         {
           "key": "juejin:2",
-          "title": "反重力接入 Cua Driver，我又震惊瘫坐了",
-          "url": "https://juejin.cn/post/7719427367622803465",
-          "score_label": "👍 29",
+          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
+          "url": "https://juejin.cn/post/7685276242113019938",
+          "score_label": "👍 363",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -491,9 +487,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "什么是 RAG？如何用 RAG 实现一个用户记忆？",
-          "url": "https://juejin.cn/post/7683339702867542058",
-          "score_label": "👍 21",
+          "title": "为什么越来越多人用 Pi ？ - 苏三说技术",
+          "url": "https://juejin.cn/post/7673855455463800847",
+          "score_label": "👍 336",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -505,9 +501,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "《Agent评测白皮书》业务实践篇：美团闪购商家知识库的评测闭环与演进",
-          "url": "https://juejin.cn/post/7722541376538165291",
-          "score_label": "👍 9",
+          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
+          "url": "https://juejin.cn/post/7711308296166129698",
+          "score_label": "👍 182",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -519,9 +515,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "iPhone Duo 留给开发者的一个月 -- 肘子的 Swift 周报 #155",
-          "url": "https://juejin.cn/post/7690456283196637184",
-          "score_label": "👍 5",
+          "title": "记录一种很新的大屏开发方式",
+          "url": "https://juejin.cn/post/7687436260063100963",
+          "score_label": "👍 178",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
