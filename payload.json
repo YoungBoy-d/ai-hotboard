@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-30",
-  "weekday": "周三",
+  "date": "2026-12-31",
+  "weekday": "周四",
   "editorial": [],
   "sources": [
     {
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 3.9M · 👍 18.0k",
+          "score_label": "⬇ 3.9M · 👍 18.2k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 234.8k · 👍 16.5k",
+          "score_label": "⬇ 232.5k · 👍 16.5k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "score_label": "⬇ 600.7k · 👍 12.4k",
+          "score_label": "⬇ 620.2k · 👍 12.6k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -102,61 +102,8 @@
       "items": [
         {
           "key": "arxiv:1",
-          "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
-          "url": "http://arxiv.org/abs/2612.47187v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML",
-            "AI"
-          ],
-          "meta": "作者 · Yuxuan Wu, Gus Xia  ·  📅 2026-12-29  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:2",
-          "title": "Toner: Improving Muon and AdamW with Input Geometry",
-          "url": "http://arxiv.org/abs/2612.47176v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML"
-          ],
-          "meta": "作者 · Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang  ·  📅 2026-12-29  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:3",
-          "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
-          "url": "http://arxiv.org/abs/2612.47173v1",
-          "score_label": "",
-          "extra": "cs.LG",
-          "source": "arxiv",
-          "source_label": "arXiv 论文",
-          "summary": "",
-          "tags": [
-            "论文",
-            "ML",
-            "math.DS"
-          ],
-          "meta": "作者 · Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong  ·  📅 2026-12-29  ·  📄 PDF",
-          "trend": "",
-          "domain": "arxiv.org"
-        },
-        {
-          "key": "arxiv:4",
-          "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
-          "url": "http://arxiv.org/abs/2612.47170v1",
+          "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+          "url": "http://arxiv.org/abs/2612.49157v1",
           "score_label": "",
           "extra": "cs.RO",
           "source": "arxiv",
@@ -167,14 +114,68 @@
             "机器人",
             "AI"
           ],
-          "meta": "作者 · Dongda Li, Senem Velipasalar  ·  📅 2026-12-29  ·  📄 PDF",
+          "meta": "作者 · Xuchuan Chen, Zekun Qi, Yintianrun Zhang  ·  📅 2026-12-30  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:2",
+          "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+          "url": "http://arxiv.org/abs/2612.49156v1",
+          "score_label": "",
+          "extra": "q-bio.NC",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "q-bio.NC",
+            "ML"
+          ],
+          "meta": "作者 · Mu Nan, Changmin Chen, Chenghan Xie  ·  📅 2026-12-30  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:3",
+          "title": "Threat Protection Configuration for AI-Assisted Programming",
+          "url": "http://arxiv.org/abs/2612.49152v1",
+          "score_label": "",
+          "extra": "cs.HC",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "cs.HC",
+            "AI"
+          ],
+          "meta": "作者 · Chao Zhang, Abe Davis  ·  📅 2026-12-30  ·  📄 PDF",
+          "trend": "",
+          "domain": "arxiv.org"
+        },
+        {
+          "key": "arxiv:4",
+          "title": "Weight-Space 3D Object Localization on Real-World NeRFs",
+          "url": "http://arxiv.org/abs/2612.49149v1",
+          "score_label": "",
+          "extra": "cs.CV",
+          "source": "arxiv",
+          "source_label": "arXiv 论文",
+          "summary": "",
+          "tags": [
+            "论文",
+            "CV",
+            "ML"
+          ],
+          "meta": "作者 · Azeez Abdikarim, Simon Matern, Olaf Hellwich  ·  📅 2026-12-30  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         },
         {
           "key": "arxiv:5",
-          "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
-          "url": "http://arxiv.org/abs/2612.47169v1",
+          "title": "Steering and certified editing with nearest prototypes",
+          "url": "http://arxiv.org/abs/2612.49148v1",
           "score_label": "",
           "extra": "cs.LG",
           "source": "arxiv",
@@ -182,9 +183,10 @@
           "summary": "",
           "tags": [
             "论文",
-            "ML"
+            "ML",
+            "NLP"
           ],
-          "meta": "作者 · Egor Surkov, Andrey Savochkin, Grigorii Gulii  ·  📅 2026-12-29  ·  📄 PDF",
+          "meta": "作者 · Akshay Balsubramani  ·  📅 2026-12-30  ·  📄 PDF",
           "trend": "",
           "domain": "arxiv.org"
         }
@@ -197,26 +199,26 @@
       "items": [
         {
           "key": "github:1",
-          "title": "Thysrael/Horizon",
-          "url": "https://github.com/Thysrael/Horizon",
-          "score_label": "★ 1,197 stars today · ★ 24,201 总",
+          "title": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills",
+          "score_label": "★ 1,689 stars today · ★ 362,846 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Python"
+            "Shell"
           ],
-          "meta": "语言 · Python",
+          "meta": "语言 · Shell",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:2",
-          "title": "thisnick/agent-wechat",
-          "url": "https://github.com/thisnick/agent-wechat",
-          "score_label": "★ 1,877 stars today · ★ 5,555 总",
+          "title": "pbakaus/impeccable",
+          "url": "https://github.com/pbakaus/impeccable",
+          "score_label": "★ 1,065 stars today · ★ 134,315 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -231,26 +233,9 @@
         },
         {
           "key": "github:3",
-          "title": "shinyobjectz/raea",
-          "url": "https://github.com/shinyobjectz/raea",
-          "score_label": "★ 295 stars today · ★ 8,400 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "TypeScript"
-          ],
-          "meta": "语言 · TypeScript",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:4",
           "title": "infiniflow/ragflow",
           "url": "https://github.com/infiniflow/ragflow",
-          "score_label": "★ 280 stars today · ★ 96,884 总",
+          "score_label": "★ 635 stars today · ★ 97,383 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -264,10 +249,27 @@
           "domain": "github.com"
         },
         {
+          "key": "github:4",
+          "title": "coreyhaines31/marketingskills",
+          "url": "https://github.com/coreyhaines31/marketingskills",
+          "score_label": "★ 313 stars today · ★ 70,185 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "JavaScript"
+          ],
+          "meta": "语言 · JavaScript",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
           "key": "github:5",
-          "title": "Panniantong/Agent-Reach",
-          "url": "https://github.com/Panniantong/Agent-Reach",
-          "score_label": "★ 1,676 stars today · ★ 130,772 总",
+          "title": "opendatalab/MinerU",
+          "url": "https://github.com/opendatalab/MinerU",
+          "score_label": "★ 403 stars today · ★ 90,068 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -289,9 +291,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "url": "https://github.com/simeronAI/marlin",
-          "score_label": "▲ 510 · 💬 133",
+          "title": "Ladybird is now available for Windows",
+          "url": "https://ladybird.org/posts/windows-alpha/",
+          "score_label": "▲ 1100 · 💬 504",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -301,13 +303,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "github.com"
+          "domain": "ladybird.org"
         },
         {
           "key": "hackernews:2",
-          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
-          "score_label": "▲ 279 · 💬 129",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "score_label": "▲ 964 · 💬 202",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -317,27 +319,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "twitter.com"
+          "domain": "jonathanlhuang.com"
         },
         {
           "key": "hackernews:3",
-          "title": "Small, quirky, needy: building language models from scratch [video]",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "score_label": "▲ 266 · 💬 33",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [],
-          "meta": "",
-          "trend": "",
-          "domain": "media.ccc.de"
-        },
-        {
-          "key": "hackernews:4",
-          "title": "ChatGPT is not your friend",
-          "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
-          "score_label": "▲ 185 · 💬 200",
+          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "score_label": "▲ 473 · 💬 119",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -347,13 +335,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "schwitzsplinters.blogspot.com"
+          "domain": "reddit.com"
         },
         {
-          "key": "hackernews:5",
-          "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
-          "url": "https://melb.now/",
-          "score_label": "▲ 116 · 💬 49",
+          "key": "hackernews:4",
+          "title": "Request Your Claude Data",
+          "url": "https://declauding.org/",
+          "score_label": "▲ 245 · 💬 36",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -361,7 +349,23 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "melb.now"
+          "domain": "declauding.org"
+        },
+        {
+          "key": "hackernews:5",
+          "title": "A rare portrait of the newsroom on the night the Titanic sank",
+          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+          "score_label": "▲ 183 · 💬 123",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "nytimes.com"
         }
       ]
     },
@@ -372,6 +376,54 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+          "url": "https://www.solidot.org/story?sid=86303",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-31",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
+          "url": "https://sspai.com/post/121983",
+          "score_label": "",
+          "extra": "少数派",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "少数派"
+          ],
+          "meta": "📅 2026-12-31",
+          "trend": "",
+          "domain": "sspai.com"
+        },
+        {
+          "key": "ai_zh:3",
+          "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+          "url": "https://www.solidot.org/story?sid=86297",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2026-12-30",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:4",
           "title": "AI 音乐人在 Spotify 上大量流失听众",
           "url": "https://www.solidot.org/story?sid=86295",
           "score_label": "",
@@ -387,57 +439,9 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:5",
           "title": "派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等",
           "url": "https://sspai.com/post/121914",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-29",
-          "trend": "",
-          "domain": "sspai.com"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
-          "url": "https://www.solidot.org/story?sid=86291",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-29",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
-          "url": "https://www.solidot.org/story?sid=86289",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-29",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
-          "url": "https://sspai.com/post/121846",
           "score_label": "",
           "extra": "少数派",
           "source": "ai_zh",
@@ -475,7 +479,7 @@
           "key": "juejin:2",
           "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
           "url": "https://juejin.cn/post/7685276242113019938",
-          "score_label": "👍 363",
+          "score_label": "👍 366",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -503,7 +507,7 @@
           "key": "juejin:4",
           "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
           "url": "https://juejin.cn/post/7711308296166129698",
-          "score_label": "👍 182",
+          "score_label": "👍 185",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -515,9 +519,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "记录一种很新的大屏开发方式",
-          "url": "https://juejin.cn/post/7687436260063100963",
-          "score_label": "👍 178",
+          "title": "用了这 Skill，前端兄弟都觉得好",
+          "url": "https://juejin.cn/post/7708682938188578854",
+          "score_label": "👍 99",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
