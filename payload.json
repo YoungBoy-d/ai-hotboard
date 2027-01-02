@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "weekday": "周五",
+  "date": "2027-01-02",
+  "weekday": "周六",
   "editorial": [],
   "sources": [
     {
@@ -12,7 +12,7 @@
           "key": "hf:1",
           "title": "Qwen/Qwen3.8-27B",
           "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
-          "score_label": "⬇ 3.0M · 👍 21.7k",
+          "score_label": "⬇ 3.0M · 👍 21.8k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -29,7 +29,7 @@
           "key": "hf:2",
           "title": "Lightricks/LTX-2.5",
           "url": "https://huggingface.co/Lightricks/LTX-2.5",
-          "score_label": "⬇ 4.0M · 👍 18.3k",
+          "score_label": "⬇ 4.0M · 👍 18.5k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -46,7 +46,7 @@
           "key": "hf:3",
           "title": "black-forest-labs/FLUX.1-dev",
           "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev",
-          "score_label": "⬇ 231.7k · 👍 16.5k",
+          "score_label": "⬇ 229.3k · 👍 16.5k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -63,7 +63,7 @@
           "key": "hf:4",
           "title": "deepseek-ai/DeepSeek-R1",
           "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
-          "score_label": "⬇ 2.2M · 👍 13.8k",
+          "score_label": "⬇ 2.0M · 👍 13.8k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -80,7 +80,7 @@
           "key": "hf:5",
           "title": "Qwen/Qwen4-35B-A3B",
           "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "score_label": "⬇ 639.9k · 👍 12.7k",
+          "score_label": "⬇ 657.9k · 👍 12.9k",
           "extra": "",
           "source": "hf",
           "source_label": "HuggingFace 模型",
@@ -201,7 +201,7 @@
           "key": "github:1",
           "title": "mattpocock/skills",
           "url": "https://github.com/mattpocock/skills",
-          "score_label": "★ 1,489 stars today · ★ 363,903 总",
+          "score_label": "★ 1,051 stars today · ★ 365,268 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -216,60 +216,43 @@
         },
         {
           "key": "github:2",
-          "title": "KeygraphHQ/shannon",
-          "url": "https://github.com/KeygraphHQ/shannon",
-          "score_label": "★ 207 stars today · ★ 56,137 总",
+          "title": "t8y2/motty",
+          "url": "https://github.com/t8y2/motty",
+          "score_label": "★ 124 stars today · ★ 7,115 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "TypeScript"
+            "Go"
           ],
-          "meta": "语言 · TypeScript",
+          "meta": "语言 · Go",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:3",
-          "title": "opendatalab/MinerU",
-          "url": "https://github.com/opendatalab/MinerU",
-          "score_label": "★ 968 stars today · ★ 90,797 总",
+          "title": "AlexsJones/llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "score_label": "★ 45 stars today · ★ 42,589 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
           "summary": "",
           "tags": [
             "开源",
-            "Python"
+            "Rust"
           ],
-          "meta": "语言 · Python",
+          "meta": "语言 · Rust",
           "trend": "",
           "domain": "github.com"
         },
         {
           "key": "github:4",
-          "title": "soxoj/maigret",
-          "url": "https://github.com/soxoj/maigret",
-          "score_label": "★ 152 stars today · ★ 43,171 总",
-          "extra": "",
-          "source": "github",
-          "source_label": "GitHub AI 仓库",
-          "summary": "",
-          "tags": [
-            "开源",
-            "Python"
-          ],
-          "meta": "语言 · Python",
-          "trend": "",
-          "domain": "github.com"
-        },
-        {
-          "key": "github:5",
-          "title": "shinyobjectz/raea",
-          "url": "https://github.com/shinyobjectz/raea",
-          "score_label": "★ 318 stars today · ★ 9,916 总",
+          "title": "KeygraphHQ/shannon",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "score_label": "★ 444 stars today · ★ 56,586 总",
           "extra": "",
           "source": "github",
           "source_label": "GitHub AI 仓库",
@@ -279,6 +262,23 @@
             "TypeScript"
           ],
           "meta": "语言 · TypeScript",
+          "trend": "",
+          "domain": "github.com"
+        },
+        {
+          "key": "github:5",
+          "title": "soxoj/maigret",
+          "url": "https://github.com/soxoj/maigret",
+          "score_label": "★ 684 stars today · ★ 43,965 总",
+          "extra": "",
+          "source": "github",
+          "source_label": "GitHub AI 仓库",
+          "summary": "",
+          "tags": [
+            "开源",
+            "Python"
+          ],
+          "meta": "语言 · Python",
           "trend": "",
           "domain": "github.com"
         }
@@ -291,9 +291,9 @@
       "items": [
         {
           "key": "hackernews:1",
-          "title": "Claude Sift Beacon Evidence",
-          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-          "score_label": "▲ 879 · 💬 606",
+          "title": "Ask HN: What career will you switch to when AI replaces developers?",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "score_label": "▲ 522 · 💬 1035",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -303,13 +303,13 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "github.com"
+          "domain": "news.ycombinator.com"
         },
         {
           "key": "hackernews:2",
-          "title": "Ask HN: Good alternatives to Claude?",
-          "url": "https://news.ycombinator.com/item?id=51139409",
-          "score_label": "▲ 314 · 💬 187",
+          "title": "Ask HN: What tools are you using to avoid AI lock in?",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "score_label": "▲ 488 · 💬 440",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -323,9 +323,9 @@
         },
         {
           "key": "hackernews:3",
-          "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-          "score_label": "▲ 187 · 💬 130",
+          "title": "The frustrations of Show HN in the AI age",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "score_label": "▲ 361 · 💬 220",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -335,13 +335,29 @@
           ],
           "meta": "",
           "trend": "",
-          "domain": "science.org"
+          "domain": "timjansen.id"
         },
         {
           "key": "hackernews:4",
-          "title": "Nice Plaintext Formats",
-          "url": "https://aartaka.me/plaintext-formats.html",
-          "score_label": "▲ 119 · 💬 61",
+          "title": "Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "score_label": "▲ 296 · 💬 106",
+          "extra": "",
+          "source": "hackernews",
+          "source_label": "Hacker News",
+          "summary": "",
+          "tags": [
+            "热议"
+          ],
+          "meta": "",
+          "trend": "",
+          "domain": "lesswrong.com"
+        },
+        {
+          "key": "hackernews:5",
+          "title": "Detecting speech without AI in just 18 KiB of C",
+          "url": "https://arxiv.org/abs/2612.49265",
+          "score_label": "▲ 209 · 💬 32",
           "extra": "",
           "source": "hackernews",
           "source_label": "Hacker News",
@@ -349,23 +365,7 @@
           "tags": [],
           "meta": "",
           "trend": "",
-          "domain": "aartaka.me"
-        },
-        {
-          "key": "hackernews:5",
-          "title": "Humans will walk on the moon again before HS2 is finished",
-          "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
-          "score_label": "▲ 88 · 💬 111",
-          "extra": "",
-          "source": "hackernews",
-          "source_label": "Hacker News",
-          "summary": "",
-          "tags": [
-            "热议"
-          ],
-          "meta": "",
-          "trend": "",
-          "domain": "keithbradnam.com"
+          "domain": "arxiv.org"
         }
       ]
     },
@@ -376,6 +376,54 @@
       "items": [
         {
           "key": "ai_zh:1",
+          "title": "2026 年可能是程序员停止手写代码的第一年",
+          "url": "https://www.solidot.org/story?sid=86317",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2027-01-01",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:2",
+          "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+          "url": "https://www.solidot.org/story?sid=86315",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2027-01-01",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:3",
+          "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+          "url": "https://www.solidot.org/story?sid=86313",
+          "score_label": "",
+          "extra": "Solidot",
+          "source": "ai_zh",
+          "source_label": "中文 AI 资讯",
+          "summary": "",
+          "tags": [
+            "Solidot"
+          ],
+          "meta": "📅 2027-01-01",
+          "trend": "",
+          "domain": "solidot.org"
+        },
+        {
+          "key": "ai_zh:4",
           "title": "朗兰兹纲领可能已部分解决",
           "url": "https://www.solidot.org/story?sid=86305",
           "score_label": "",
@@ -391,7 +439,7 @@
           "domain": "solidot.org"
         },
         {
-          "key": "ai_zh:2",
+          "key": "ai_zh:5",
           "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
           "url": "https://www.solidot.org/story?sid=86304",
           "score_label": "",
@@ -403,54 +451,6 @@
             "Solidot"
           ],
           "meta": "📅 2026-12-31",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:3",
-          "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
-          "url": "https://www.solidot.org/story?sid=86303",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-31",
-          "trend": "",
-          "domain": "solidot.org"
-        },
-        {
-          "key": "ai_zh:4",
-          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-          "url": "https://sspai.com/post/121983",
-          "score_label": "",
-          "extra": "少数派",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "少数派"
-          ],
-          "meta": "📅 2026-12-31",
-          "trend": "",
-          "domain": "sspai.com"
-        },
-        {
-          "key": "ai_zh:5",
-          "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
-          "url": "https://www.solidot.org/story?sid=86297",
-          "score_label": "",
-          "extra": "Solidot",
-          "source": "ai_zh",
-          "source_label": "中文 AI 资讯",
-          "summary": "",
-          "tags": [
-            "Solidot"
-          ],
-          "meta": "📅 2026-12-30",
           "trend": "",
           "domain": "solidot.org"
         }
@@ -477,9 +477,9 @@
         },
         {
           "key": "juejin:2",
-          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
-          "url": "https://juejin.cn/post/7711308296166129698",
-          "score_label": "👍 186",
+          "title": "AI会让程序员失业吗？200年前的手工织工已经给出了答案",
+          "url": "https://juejin.cn/post/7685276242113019938",
+          "score_label": "👍 377",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -491,9 +491,9 @@
         },
         {
           "key": "juejin:3",
-          "title": "记录一种很新的大屏开发方式",
-          "url": "https://juejin.cn/post/7687436260063100963",
-          "score_label": "👍 178",
+          "title": "前端转全栈别死记硬背，要学会后端看项目的思维",
+          "url": "https://juejin.cn/post/7711308296166129698",
+          "score_label": "👍 187",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -505,9 +505,9 @@
         },
         {
           "key": "juejin:4",
-          "title": "用了这 Skill，前端兄弟都觉得好",
-          "url": "https://juejin.cn/post/7708682938188578854",
-          "score_label": "👍 99",
+          "title": "记录一种很新的大屏开发方式",
+          "url": "https://juejin.cn/post/7687436260063100963",
+          "score_label": "👍 179",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
@@ -519,9 +519,9 @@
         },
         {
           "key": "juejin:5",
-          "title": "🔥🔥都 2026 年底了，你还没搞懂 Harness 到底是什么？",
-          "url": "https://juejin.cn/post/7713421043817349154",
-          "score_label": "👍 71",
+          "title": "用了这 Skill，前端兄弟都觉得好",
+          "url": "https://juejin.cn/post/7708682938188578854",
+          "score_label": "👍 101",
           "extra": "",
           "source": "juejin",
           "source_label": "掘金 AI",
